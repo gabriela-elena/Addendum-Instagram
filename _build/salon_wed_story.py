@@ -34,9 +34,9 @@ SERIF = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B
 def stacked_lines_frame(img, lines, size='3000px auto', pos='50% 100%', dim=.38):
     """Centered lines in a thin high-contrast serif over a dark photo (from the user's mock-up, 2026-12-22)."""
     rows = ''.join(f'<div style="margin-top:{0 if i == 0 else 150}px">{t}</div>' for i, t in enumerate(lines))
-    return f'''{SERIF}<div class="cv"><div class="a" style="inset:0;background:#1C1712 url('{img}') {pos}/{size} no-repeat"></div>
+    return f'''<div class="cv"><div class="a" style="inset:0;background:#1C1712 url('{img}') {pos}/{size} no-repeat"></div>
   <div class="a" style="inset:0;background:rgba(28,23,18,{dim})"></div>
-  <div class="a" style="left:40px;right:40px;top:50%;transform:translateY(-50%);text-align:center;font-family:'Bodoni Moda',serif;font-weight:400;font-size:100px;letter-spacing:-.05em;line-height:1;color:#F4F1EA">{rows}</div></div>'''
+  <div class="a" style="left:20px;right:20px;top:50%;transform:translateY(-50%);text-align:center;white-space:nowrap;font-family:'EB Garamond',Georgia,serif;font-weight:400;font-size:120px;letter-spacing:-.015em;line-height:1;color:#F4F1EA">{rows}</div></div>'''
 
 def type_frame(label, head, body, bg=DARK_BROWN):
     """Text only on the dark brown background."""

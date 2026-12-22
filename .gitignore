@@ -1,0 +1,7 @@
+# render scratch files
+_build/.tmp/
+__pycache__/
+*.pyc
+# system / editor
+.DS_Store
+.vscode/

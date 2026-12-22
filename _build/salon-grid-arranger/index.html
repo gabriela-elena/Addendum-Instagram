@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salon grid planner</title>
+<meta name="claude:search" content="A drag-and-drop planner for a salon's Instagram profile grid. Every planned post can be dragged or tapped to swap places, and alternates move in from a tray. Dark brown and cream layout with serif headings, shaped like a phone feed preview or grid mock-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14110E;--card:#1C1712;--ink:#EAEBDB;--mu:#B8A18C;--line:rgba(234,235,219,.16);--lime:#B8A18C}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "EB Garamond",Georgia,serif;overflow-x:clip}
+header{padding:28px 20px 8px;max-width:1100px;margin:0 auto}
+h1{font-size:46px;line-height:1.05;font-weight:400;margin:0}h1 i{color:var(--mu)}
+header p{color:var(--mu);margin:10px 0 0;max-width:62ch}
+main{max-width:1100px;margin:0 auto;padding:18px 20px 60px;display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:36px;align-items:start}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}}
+.phone{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:14px 10px 18px}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mu);padding:2px 6px 10px}
+.bar b{color:var(--ink);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.t{position:relative;aspect-ratio:4/5;background:#ddd center/cover no-repeat;border:0;padding:0;cursor:pointer;outline-offset:-3px}
+.t:focus-visible{outline:3px solid var(--lime)}
+.t.sel{outline:4px solid var(--lime)}
+.t.over{outline:4px dashed var(--lime)}
+.t .tag{position:absolute;left:5px;top:5px;font-size:11px;font-weight:600;padding:2px 6px;background:var(--lime);color:#111110}
+.t .tag.posted{background:rgba(17,17,16,.72);color:#fff}
+.t .tag.pin{background:#111110;color:var(--lime)}
+.split{grid-column:1/-1;font-size:13px;color:var(--mu);padding:8px 4px 4px;display:flex;gap:8px;align-items:center}
+.split::after{content:"";flex:1;height:1px;background:var(--line)}
+aside{display:grid;gap:22px}
+h2{font:500 13px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin:0 0 10px}
+.panel{background:var(--card);border:1px solid var(--line);padding:18px}
+.panel p{margin:0 0 10px;color:var(--mu);font-size:15px}
+.tray{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px;min-height:80px;padding:6px;border:1px dashed var(--line)}
+.tray.over{border-color:var(--lime);background:color-mix(in srgb,var(--lime) 14%,transparent)}
+.tray .empty{grid-column:1/-1;color:var(--mu);font-size:14px;align-self:center;text-align:center}
+.sel-info{min-height:24px;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button.b{font:500 13px 'DM Mono',monospace;letter-spacing:.04em;min-height:44px;padding:0 16px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button.b.main{background:#EAEBDB;border-color:#EAEBDB;color:#14110E}
+button.b:disabled{opacity:.35;cursor:default}
+button.b:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+ol{margin:6px 0 0;padding-left:22px}ol li{padding:3px 0}
+.note{font-size:13px;color:var(--mu)}
+.arch{display:flex;flex-wrap:wrap;gap:6px}
+.arch .t{width:64px}
+</style>
+</head>
+<body>
+<header>
+<h1>Salon grid <i>planner</i></h1>
+<p>Drag a post onto another to swap them, or tap one and then tap another. The 12 new posts move freely. The posts below the line are already up, so they stay in place. More photos from the shoot wait in the swap-in tray.</p>
+</header>
+<main>
+<section class="phone" aria-label="Grid preview">
+<div class="bar"><b>addendumsalon</b><span id="count"></span></div>
+<div class="grid" id="grid"></div>
+</section>
+<aside>
+<div class="panel">
+<h2>Selected</h2>
+<div class="sel-info" id="selInfo">Tap a post</div>
+<div class="row" id="selBtns"></div>
+</div>
+<div class="panel">
+<h2>Swap in</h2>
+<p>Alternates, and any post you take out of the grid. Drag one onto a grid post to swap, or drop a grid post here to take it out.</p>
+<div class="tray" id="tray"></div>
+</div>
+<div class="panel">
+<h2>Posting order</h2>
+<p>The newest post shows top left, so post from the bottom of the grid up.</p>
+<ol id="order"></ol>
+<div class="row"><button class="b main" id="copy">Copy posting order</button><button class="b" id="reset">Reset</button></div>
+<div class="note" id="msg" aria-live="polite"></div>
+</div>
+</aside>
+</main>
+<script>
+{
+const NEW = [
+  ['01-happy-client','Client after her appointment',''],
+  ['02-drink-pour','Drink being poured',''],
+  ['03-blowout-round-brush','Blowout with a round brush',''],
+  ['04-reception-wall','Reception and the Addendum wall',''],
+  ['05-blonding-foils','Blonding with foils',''],
+  ['06-milbon-smooth-repair','Milbon Smooth and Repair',''],
+  ['07-extension-match','Matching extensions to her hair',''],
+  ['08-drink-bar','Drink on the bar',''],
+  ['09-stylist-styling','Stylist styling a client',''],
+  ['10-foils-close','Foils, up close',''],
+  ['11-front-desk-booking','Front desk, booking',''],
+  ['12-blowout-finish','Blowout finish',''],
+  ['13-color-swatches','Color swatches',''],
+  ['14-client-selfie','Client selfie',''],
+  ['15-milbon-smooth','Milbon Smooth',''],
+  ['16-precision-cut','Precision cut',''],
+  ['17-cocktail','Cocktail in hand',''],
+  ['18-salon-floor','The salon floor',''],
+  ['alt-iced-latte','Iced latte',''],
+  ['alt-extension-consult','Extension consultation',''],
+  ['alt-color-consult','Color consultation',''],
+  ['alt-stylist-at-work','Stylist at work',''],
+  ['alt-brushing-out','Brushing out',''],
+  ['alt-client-photo','Client taking a photo',''],
+  ['alt-matcha-pour','Matcha pour',''],
+  ['alt-milbon-smooth-2','Milbon Smooth, second shot',''],
+  ['alt-hair-blend','Hair color blend',''],
+  ['alt-arches','The arches',''],
+  ['type-blowout-membership','Type: the Blowout Membership',''],
+  ['type-new-color','Type: new year, new color',''],
+  ['type-menu','Type: the service menu',''],
+  ['type-consultation','Type: the consultation',''],
+  ['text-blowout-membership','The Blowout Membership (text on photo)',''],
+  ['membership-guide','Membership guide (carousel cover)',''],
+  ['hair-blonde-brown-blend','Hair close-up: blonde and brown',''],
+  ['hair-blonde-close','Hair close-up: blonde',''],
+  ['hair-sleek-lengths','Hair close-up: sleek lengths',''],
+  ['hair-blend-2','Hair close-up: blend','']
+];
+const POSTED = ['Brunette waves','Highlights and the Addendum wall','The salon at dusk','Long blonde from behind','Iced latte','Blonde and brown close-up','Hair close-up and Milbon','Brunette lob','Long platinum blonde','Precision cut','Addendum Hair brush','Wallpaper reel','Milbon Smooth and Repair','Reception','Round brush'];
+const P = {};
+NEW.forEach(([id,t,c])=>P[id]={id,t:t,c,src:'img/'+id+'.jpg',live:false});
+const LIVE = POSTED.map((t,i)=>{const id='live-'+String(i+1).padStart(2,'0');P[id]={id,t,src:'img/'+id+'.jpg',live:true};return id});
+const DEF = ()=>({plan:['01-happy-client','hair-blonde-brown-blend','membership-guide','04-reception-wall','14-client-selfie','alt-matcha-pour','hair-blonde-close','alt-brushing-out','alt-arches','alt-client-photo','hair-sleek-lengths','09-stylist-styling'],   // varied: after looks, hair close-ups, the space (user, 2026-12-15)
+  tray:['text-blowout-membership','hair-blend-2','05-blonding-foils','07-extension-match','11-front-desk-booking','alt-color-consult','06-milbon-smooth-repair','16-precision-cut','alt-iced-latte','type-blowout-membership','type-new-color','type-menu','type-consultation','03-blowout-round-brush','12-blowout-finish','17-cocktail','02-drink-pour','08-drink-bar','10-foils-close','13-color-swatches','15-milbon-smooth','18-salon-floor','alt-extension-consult','alt-stylist-at-work','alt-milbon-smooth-2','alt-hair-blend']});
+const KEY='salon-grid-plan-v9';
+let S; try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S||!Array.isArray(S.plan))S=DEF();
+let sel=null, drag=null;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const where=id=>S.plan.includes(id)?'plan':S.tray.includes(id)?'tray':'live';
+const tile=(id,tag)=>`<button class="t${sel===id?' sel':''}" data-id="${id}" draggable="${P[id].live?'false':'true'}" style="background-image:url('${P[id].src}')" aria-label="${esc(P[id].t)}">${tag||''}</button>`;
+function render(){
+  $('grid').innerHTML=S.plan.map(id=>tile(id)).join('')+'<div class="split">Already posted</div>'+LIVE.map(id=>tile(id)).join('');
+  $('tray').innerHTML=S.tray.length?S.tray.map(id=>tile(id)).join(''):'<div class="empty">Drop a post here to take it out of the grid</div>';
+  $('count').textContent=S.plan.length+' new · '+LIVE.length+' posted';
+  $('order').innerHTML=S.plan.slice().reverse().map(id=>`<li>${esc(P[id].t)}</li>`).join('')||'<li class="note">No posts in the grid</li>';
+  renderSel(); save();
+}
+function renderSel(){
+  const b=$('selBtns');
+  if(!sel){$('selInfo').textContent='Tap a post';b.innerHTML='';return}
+  const p=P[sel],w=where(sel);
+  $('selInfo').textContent=p.t+(w==='tray'?' · in swap-in tray':w==='live'?' · already posted, stays in place':'');
+  let h='';
+  if(w==='plan'){const i=S.plan.indexOf(sel);h+=`<button class="b" data-a="up" ${i?'':'disabled'}>Move earlier</button><button class="b" data-a="down" ${i<S.plan.length-1?'':'disabled'}>Move later</button><button class="b" data-a="out">Take out</button>`}
+  else if(w==='tray')h+='<button class="b main" data-a="in">Add to grid</button>';
+  b.innerHTML=h+'<button class="b" data-a="none">Done</button>';
+}
+const movable=id=>['plan','tray'].includes(where(id));
+function swap(a,b){
+  if(a===b||!movable(a)||!movable(b))return false;
+  const la=S[where(a)],lb=S[where(b)],ia=la.indexOf(a),ib=lb.indexOf(b);
+  la[ia]=b;lb[ib]=a;return true;
+}
+function toTray(id){if(where(id)==='plan'){S.plan.splice(S.plan.indexOf(id),1);S.tray.push(id)}}
+function pick(id){
+  if(sel&&sel!==id&&swap(sel,id)){sel=null;render();return}
+  sel=sel===id?null:id;render();
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('.t');if(t){pick(t.dataset.id);return}
+  const a=e.target.closest('[data-a]');if(!a||!sel)return;
+  const k=a.dataset.a,i=S.plan.indexOf(sel);
+  if(k==='up'&&i>0)[S.plan[i-1],S.plan[i]]=[S.plan[i],S.plan[i-1]];
+  if(k==='down'&&i<S.plan.length-1)[S.plan[i+1],S.plan[i]]=[S.plan[i],S.plan[i+1]];
+  if(k==='out')toTray(sel);
+  if(k==='in'){S.tray.splice(S.tray.indexOf(sel),1);S.plan.push(sel)}
+  if(k==='none')sel=null;
+  render();
+});
+document.addEventListener('dragstart',e=>{const t=e.target.closest('.t');if(!t||!movable(t.dataset.id)){e.preventDefault();return}drag=t.dataset.id;e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',drag)});
+document.addEventListener('dragover',e=>{if(!drag)return;const t=e.target.closest('.t'),tr=e.target.closest('#tray');if((t&&movable(t.dataset.id))||tr){e.preventDefault();document.querySelectorAll('.over').forEach(x=>x.classList.remove('over'));(t&&movable(t.dataset.id)?t:$('tray')).classList.add('over')}});
+document.addEventListener('drop',e=>{if(!drag)return;e.preventDefault();const t=e.target.closest('.t');
+  if(t&&movable(t.dataset.id))swap(drag,t.dataset.id);else if(e.target.closest('#tray'))toTray(drag);
+  drag=null;sel=null;render()});
+document.addEventListener('dragend',()=>{drag=null;document.querySelectorAll('.over').forEach(x=>x.classList.remove('over'))});
+$('reset').addEventListener('click',()=>{S=DEF();sel=null;render();$('msg').textContent='Back to the suggested order.'});
+$('copy').addEventListener('click',async()=>{
+  const txt=S.plan.slice().reverse().map((id,i)=>`${i+1}. ${P[id].t}`).join('\n');
+  try{await navigator.clipboard.writeText(txt);$('msg').textContent='Copied.'}catch(e){$('msg').textContent='Copy was blocked here. Select the list above and copy it.'}
+});
+render();
+}
+</script>
+</body>
+</html>

@@ -19,8 +19,8 @@ F = [
    'Detangle wet, smooth dry. Sold as a bundle.', '', layout='split', split_at=600, bg='#2A2928', blend=True, pos='center 40%')),
  ('3-round-brush', s(url(HERE, 'assets', 'round-brush-concrete.jpg'), 'For the blowout', 'The <i>Round Brush</i>',
    'Natural boar bristles and a cork handle.', '', layout='top', light=True, size='1500px auto', pos='50% 0%')),
- ('4-clip-ins', s(ph('clip-in-sets/mint-julep.jpg'), 'Wear as much as you need', 'Reserve <i>Clip-Ins</i>',
-   'Eight pieces of 100% virgin human hair.', '', layout='split', split_at=600, light=True, size='1500px auto', pos='52% 0%', bg='#F7F6F2')),
+ ('4-clip-ins', s(ph('clip-in-sets/old-fashioned.jpg'), 'Wear as much as you need', 'Reserve <i>Clip-Ins</i>',
+   'Eight pieces of 100% virgin human hair.', '', layout='mid', size='2300px auto', pos='52% 21%', bg='#F5F4F0')),
  ('5-clip-in-care', s(ph('products/brush-on-hair-embossed.jpg'), 'Brushing your clip-ins', 'Skip the <i>clips</i>',
    'Hold the hair just below them, then brush.', '', layout='top')),
 ]

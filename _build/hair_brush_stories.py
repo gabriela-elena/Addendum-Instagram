@@ -7,14 +7,14 @@ Run:  python3 hair_brush_stories.py [filter]
 import os, sys
 import story_format
 from story_format import story, css
-from common import IG, ph, url, render, LM_PH
+from common import IG, HERE, ph, url, render
 story_format.SHOW_CTA = False
 OUT = os.path.join(IG, 'hair-stories-brushes')
 def s(*a, **k): return story('hair', *a, **k)
 
 F = [
- ('1-brushes', s(url(LM_PH, 'brush-in-hair.jpg'), 'The gift guide', 'Gifts for<br><i>hair people</i>',
-   'Brushes made for extensions.', '', layout='split', split_at=800, bg='#17140D', blend=True, pos='center 40%', hpx=108, bpx=46)),
+ ('1-brushes', s(url(HERE, 'assets', 'brushes-trio-wall.jpg'), 'The gift guide', 'Gifts for<br><i>hair people</i>',
+   'Brushes made for extensions.', '', layout='split', split_at=780, light=True, bg='#ACADB1', blend=True, pos='center', hpx=108, bpx=46)),
  ('2-wet-brush', s(ph('products/brush-wet-light.jpg'), 'For wet hair', 'The <i>Wet Brush</i>',
    'Stainless steel bristles that detangle fast.', '', layout='split', split_at=600, light=True, bg='#CAC7C3', blend=True, pos='center 45%')),
  ('3-dry-brush', s(ph('brush-proof-dry.png'), 'For dry hair', 'The <i>Dry Brush</i>',

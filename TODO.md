@@ -27,6 +27,7 @@ For the week of 2026-12-14.
 - [ ] Posts: 3 posts (leave-in, brushing, hair photo) in hair-posts-week-2026-12-21/; Dry Brush photo moved to Sat 1/2
 
 ### Addendum Salon
+- [ ] Wed 12/23 story (blowouts): 4 frames in salon-stories-wed-2026-12-23/ (plan: salon-story-wed-2026-12-23.md; schedule, no CTAs)
 - [ ] Sat 12/26 story: 4 frames in salon-stories-sat-2026-12-26/ (plan: salon-story-sat-2026-12-26.md; schedule, no CTAs)
 - [ ] Stories: 15 frames in salon-stories-week-2026-12-21/ (plan: salon-week-2026-12-21.md)
 - [ ] Posts: 4 posts (2 carousels, 2 photos) in salon-posts-week-2026-12-21/

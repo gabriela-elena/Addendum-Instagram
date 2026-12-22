@@ -42,11 +42,12 @@ body{{background:{b['bg']};color:{b['fg']};-webkit-font-smoothing:antialiased}}
 .lt{{color:{b['fg_dk']}}} .lt .lb{{color:{b['sub_dk']}}} .lt .p{{color:{b['fg_dk']}}}
 """
 
-def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='cover', light=False, bg=None, split_at=720, img_bottom=None, size=None, text_top=300, blend=False):
+def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='cover', light=False, bg=None, split_at=720, img_bottom=None, size=None, text_top=300, blend=False, hpx=None, bpx=None):
     b = SALON if brand == 'salon' else HAIR
     ov = b['ov']
-    lab = f'<div class="lb">{label}</div><div class="h">{head}</div>'
-    bod = f'<div class="p" style="white-space:nowrap">{body}</div>' if body else ''
+    hs = f' style="font-size:{hpx}px"' if hpx else ''
+    lab = f'<div class="lb">{label}</div><div class="h"{hs}>{head}</div>'
+    bod = f'<div class="p" style="white-space:nowrap{";font-size:%dpx" % bpx if bpx else ""}">{body}</div>' if body else ''
     cta = f'<div class="a cta" style="left:96px;top:{CTA_TOP}px">{esc(link)}&nbsp;&nbsp;↓</div>' if SHOW_CTA and link else ''
     cls = 'cv lt' if light else 'cv'
     if layout == 'split':

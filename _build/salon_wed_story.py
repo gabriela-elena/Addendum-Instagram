@@ -58,7 +58,7 @@ F = [
    'Every blowout is tailored to the style you love.', '', layout='low', pos='center 30%')),
  ('3-freshly-washed', stacked_lines_frame(url(PH, 'clip-in-sets', 'rob-roy.jpg'), ['Freshly Washed', 'Professionally Styled', 'Effortlessly Polished'], size='5000px auto', pos='46% 52%')),
  ('4-memberships', centered_paragraph_frame(shoot('Photo May 03 2026, 6 37 50 AM.jpg'), 'Blowout <i>Memberships.</i>',
-   'Make every week feel like an occasion.<br>Four blowouts every month, for freshly washed and styled hair every week')),
+   'Make every week feel like an occasion. Four blowouts every month, for freshly washed and styled hair every week')),
  ('5-book', s(shoot('Photo Jun 26 2026, 2 08 54 AM.jpg'), 'Luxury, every week', 'Book your <i>blowout.</i>',
    '', '', layout='low', pos='center 30%')),
 ]

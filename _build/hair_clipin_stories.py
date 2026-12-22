@@ -29,7 +29,7 @@ F = [
    'From the lightest blonde to black.', '', layout='top', pos='center')),
  ('3-your-way', s(ph('clip-in-sets/mai-tai.jpg'), 'Wear as much as you need', 'Three or <i>all</i>',
    'Three for every day, all for full volume.', '', layout='split', split_at=480, light=True, bg='#F7F6F2', size='1500px auto', pos='52% 0%')),
- ('4-day-night', s(ph('clip-in-sets/black-magic.jpg'), 'Clip in, clip out', 'All day, <i>not all night</i>',
+ ('4-day-night', s(ph('clip-in-sets/black-magic.jpg'), 'Instant length, no commitment', 'Reserve <i>Clip-Ins</i>',
    'Wear them all day, take them out at night.', '', layout='low', size='2800px auto', pos='50% 19%', bg='#F5F4F0')),
  ('5-test-piece', side_by_side(ph('clip-in-pieces-white/dark-n-stormy.png'), 'Not sure of your match?', 'Try the color<br>match piece',
    'The 8<sup style="font-size:.55em">th</sup> piece is packed separately,<br>so you can check your match<br>before opening the main bag.', bg='#F6F4F0')),

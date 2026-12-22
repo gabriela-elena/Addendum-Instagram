@@ -42,7 +42,7 @@ body{{background:{b['bg']};color:{b['fg']};-webkit-font-smoothing:antialiased}}
 .lt{{color:{b['fg_dk']}}} .lt .lb{{color:{b['sub_dk']}}} .lt .p{{color:{b['fg_dk']}}}
 """
 
-def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='cover', light=False, bg=None, split_at=720, img_bottom=None, size=None, text_top=300):
+def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='cover', light=False, bg=None, split_at=720, img_bottom=None, size=None, text_top=300, blend=False):
     b = SALON if brand == 'salon' else HAIR
     ov = b['ov']
     lab = f'<div class="lb">{label}</div><div class="h">{head}</div>'
@@ -51,9 +51,11 @@ def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='
     cls = 'cv lt' if light else 'cv'
     if layout == 'split':
         bot = img_bottom or H
-        pic = f'''<div class="a" style="left:0;right:0;top:{split_at}px;height:{bot - split_at}px;background:{bg or b['bg']} url('{img}') {pos}/{fit} no-repeat"></div>'''
+        pic = f'''<div class="a" style="left:0;right:0;top:{split_at}px;height:{bot - split_at}px;background:{bg or b['bg']} url('{img}') {pos}/{size or fit} no-repeat"></div>'''
         shade = (f'<div class="a" style="left:0;right:0;bottom:0;height:480px;background:linear-gradient(to top,rgba({ov},.7),rgba({ov},0))"></div>'
                  if bot == H and fit == 'cover' else '')
+        if blend:  # soften the seam between the solid block and the photo
+            shade += f'<div class="a" style="left:0;right:0;top:{split_at}px;height:220px;background:linear-gradient(to bottom,{bg or b["bg"]},transparent)"></div>'
         return f'''<div class="{cls}" style="background:{bg or b['bg']}">{pic}{shade}
   <div class="a" style="left:96px;right:96px;top:300px">{lab}<div style="margin-top:30px">{bod}</div></div>{cta}</div>'''
     photo = f'''<div class="a" style="inset:0;background:{bg or b['bg']} url('{img}') {pos}/{size or fit} no-repeat"></div>'''

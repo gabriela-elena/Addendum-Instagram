@@ -6,9 +6,9 @@
 |---|---|
 | 1-fresh-start | New year, healthy hair · A fresh *start.* · Gloss, treatment and trim ideas for January. |
 | 2-one-a-week | One a week · Gloss. Treat. *Trim.* · Pick four for the month, one each week. |
-| 3-book | January books are open · Book your *first week.* · Book with me, or through @addendumsalon. |
+| 3-book | January books are open · Start the year *right.* · Book through the link in our bio. |
 
 **Caption**
-New year, healthy hair. January books are open.
+New year, healthy hair. Gloss, treatment or a fresh trim: pick four for January, one a week.
 
-Book with me — link in bio, or book through @addendumsalon.
+Our January books are open. Book through the link in our bio.

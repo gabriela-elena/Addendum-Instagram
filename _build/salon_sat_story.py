@@ -17,8 +17,8 @@ F = [
    'Gloss, treatment and trim ideas for January.', '', layout='low', pos='center 20%')),
  ('2-one-a-week', s(url(LM_PH, 'hair-light.jpg'), 'One a week', 'Gloss. Treat. <i>Trim.</i>',
    'Pick four for the month, one each week.', '', layout='low', pos='center')),
- ('3-book', s(url(SALON_PH, 'lm-cut-blend.jpg'), 'January books are open', 'Book your <i>first week.</i>',
-   'Book with me, or through @addendumsalon.', '', layout='low', pos='center 25%')),
+ ('3-book', s(url(SALON_PH, 'lm-cut-blend.jpg'), 'January books are open', 'Start the year <i>right.</i>',
+   'Book through the link in our bio.', '', layout='low', pos='center 25%')),
 ]
 only = sys.argv[1] if len(sys.argv) > 1 else ''
 for n, b in F:

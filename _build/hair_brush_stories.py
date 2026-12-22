@@ -21,8 +21,8 @@ F = [
    'Natural boar bristles and a cork handle.', '', layout='top', light=True, size='1500px auto', pos='50% 0%')),
  ('4-clip-ins', s(ph('clip-in-sets/old-fashioned.jpg'), 'Wear as much as you need', 'Reserve <i>Clip-Ins</i>',
    'Eight pieces of 100% virgin human hair.', '', layout='mid', size='2300px auto', pos='52% 21%', bg='#F5F4F0')),
- ('5-clip-in-care', s(ph('products/brush-on-hair-embossed.jpg'), 'Brushing your clip-ins', 'Skip the <i>clips</i>',
-   'Hold the hair just below them, then brush.', '', layout='top')),
+ ('5-shop', s(ph('products/brush-on-hair-embossed.jpg'), 'Addendum Hair', 'Shop <i>Addendum</i>',
+   'Brushes, clip-ins and care for extensions.', '', layout='top')),
 ]
 only = sys.argv[1] if len(sys.argv) > 1 else ''
 for n, b in F:

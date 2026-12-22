@@ -10,6 +10,6 @@ There's no CTA on the frames: add your own CTA and link sticker in Instagram. To
 | 2-wet-dry | Detangle and smooth · Wet + Dry Brush · Sold alone or as a set. |
 | 3-round-brush | For the blowout · The Round Brush · Natural boar bristles and a cork handle. (on concrete) |
 | 4-clip-ins | Wear as much as you need · Reserve Clip-Ins · Eight pieces of 100% virgin human hair. (dark Old Fashioned set, white text, like the Salon slide) |
-| 5-clip-in-care | Brushing your clip-ins · Skip the clips · Hold the hair just below them, then brush. |
+| 5-shop | Addendum Hair · Shop Addendum · Brushes, clip-ins and care for extensions. |
 
 CTA ideas: Shop brushes · Find your brush · Brush up · Shop the brushes · Shop clip-ins (frame 7).

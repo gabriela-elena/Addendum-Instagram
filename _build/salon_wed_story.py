@@ -7,7 +7,7 @@ Run:  python3 salon_wed_story.py [filter]
 import os, sys, urllib.parse
 import story_format
 from story_format import story, css
-from common import IG, render
+from common import IG, PH, url, render
 story_format.SHOW_CTA = False
 OUT = os.path.join(IG, 'salon-stories-wed-2026-12-23')
 LMD = '/Users/lisahadesktop/Documents/AddendumHair/AddendumHair_Photos/Addendum_LaurenMonet/'
@@ -29,6 +29,15 @@ def photo_type_frame(img, label, head, body, dim=.62):
   <div class="a" style="left:96px;right:96px;top:50%;transform:translateY(-50%)">
   <div class="lb">{label}</div><div class="h">{head}</div><div style="margin-top:30px"><div class="p" style="white-space:nowrap">{body}</div></div></div></div>'''
 
+SERIF = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&display=swap">'
+
+def stacked_lines_frame(img, lines, size='3000px auto', pos='50% 100%', dim=.38):
+    """Centered lines in a thin high-contrast serif over a dark photo (from the user's mock-up, 2026-12-22)."""
+    rows = ''.join(f'<div style="margin-top:{0 if i == 0 else 150}px">{t}</div>' for i, t in enumerate(lines))
+    return f'''{SERIF}<div class="cv"><div class="a" style="inset:0;background:#1C1712 url('{img}') {pos}/{size} no-repeat"></div>
+  <div class="a" style="inset:0;background:rgba(28,23,18,{dim})"></div>
+  <div class="a" style="left:40px;right:40px;top:50%;transform:translateY(-50%);text-align:center;font-family:'Bodoni Moda',serif;font-weight:400;font-size:100px;letter-spacing:-.05em;line-height:1;color:#F4F1EA">{rows}</div></div>'''
+
 def type_frame(label, head, body, bg=DARK_BROWN):
     """Text only on the dark brown background."""
     return f'''<div class="cv" style="background:{bg}"><div class="a" style="left:96px;right:96px;top:50%;transform:translateY(-50%)">
@@ -39,8 +48,9 @@ F = [
    'Fresh, polished and ready for the week.', '', layout='low', pos='center 30%', hpx=120, bpx=48, dim=.28)),
  ('2-your-style', s(shoot('Photo Jun 26 2026, 2 04 49 AM.jpg'), 'Made for your hair', 'Sleek, soft or <i>volume.</i>',
    'Every blowout is tailored to the style you love.', '', layout='low', pos='center 30%')),
- ('3-memberships', photo_type_frame(shoot('Photo May 03 2026, 6 37 50 AM.jpg'), 'Blowout Memberships', 'Four blowouts,<br><i>every month.</i>', 'Freshly styled hair, every week.')),
- ('4-book', s(shoot('Photo Jun 26 2026, 2 08 54 AM.jpg'), 'Luxury, every week', 'Book your <i>blowout.</i>',
+ ('3-freshly-washed', stacked_lines_frame(url(PH, 'clip-in-sets', 'rob-roy.jpg'), ['Freshly Washed', 'Professionally Styled', 'Effortlessly Polished'], size='5000px auto', pos='46% 52%')),
+ ('4-memberships', photo_type_frame(shoot('Photo May 03 2026, 6 37 50 AM.jpg'), 'Blowout Memberships', 'Four blowouts,<br><i>every month.</i>', 'Freshly styled hair, every week.')),
+ ('5-book', s(shoot('Photo Jun 26 2026, 2 08 54 AM.jpg'), 'Luxury, every week', 'Book your <i>blowout.</i>',
    'Book through the link in our bio.', '', layout='low', pos='center 30%')),
 ]
 only = sys.argv[1] if len(sys.argv) > 1 else ''

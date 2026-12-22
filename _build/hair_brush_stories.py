@@ -19,9 +19,13 @@ F = [
    'Sold alone or as a set.', '', layout='split', split_at=600, bg='#2A2928', blend=True, pos='center 40%')),
  ('3-round-brush', s(url(HERE, 'assets', 'round-brush-concrete.jpg'), 'For the blowout', 'The <i>Round Brush</i>',
    'Natural boar bristles and a cork handle.', '', layout='top', light=True, size='1500px auto', pos='50% 0%')),
- ('4-clip-ins', s(ph('clip-in-sets/old-fashioned.jpg'), 'Wear as much as you need', 'Reserve <i>Clip-Ins</i>',
+ ('4-double-shot', s(ph('products/doubleshot-product-3.jpg'), 'For the one with extensions', 'Double <i>Shot</i>',
+   'The leave-in made for extensions.', '', layout='top', light=True, pos='center 60%', text_top=230)),
+ ('5-install-kit', s(ph('products/tools/case-closed-linen.jpg'), 'For the stylist', 'Installation <i>Tool Kit</i>',
+   'Every essential install tool, in one case.', '', layout='split', split_at=640, light=True, bg='#EEEDE9', blend=True, pos='center')),
+ ('6-clip-ins', s(ph('clip-in-sets/old-fashioned.jpg'), 'Wear as much as you need', 'Reserve <i>Clip-Ins</i>',
    'Eight pieces of 100% virgin human hair.', '', layout='mid', size='2300px auto', pos='52% 21%', bg='#F5F4F0')),
- ('5-shop', s(ph('products/brush-on-hair-embossed.jpg'), 'Addendum Hair', 'Shop <i>Addendum</i>',
+ ('7-shop', s(ph('products/brush-on-hair-embossed.jpg'), 'Addendum Hair', 'Shop <i>Addendum</i>',
    'Brushes, clip-ins and care for extensions.', '', layout='top')),
 ]
 only = sys.argv[1] if len(sys.argv) > 1 else ''

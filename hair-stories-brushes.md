@@ -1,6 +1,6 @@
 # Addendum Hair: Brush Stories
 
-5 frames, 1080 × 1920, in `hair-stories-brushes/`. Post them in file-name order. The text sits on clear background, never over the product.
+7 frames, 1080 × 1920, in `hair-stories-brushes/`. Post them in file-name order. The text sits on clear background, never over the product.
 
 There's no CTA on the frames: add your own CTA and link sticker in Instagram. To change the frames, edit and run `_build/hair_brush_stories.py`.
 
@@ -9,7 +9,9 @@ There's no CTA on the frames: add your own CTA and link sticker in Instagram. To
 | 1-brushes | The gift guide · Gifts for / hair people · Brushes made for extensions. (the three brushes against a wall) |
 | 2-wet-dry | Detangle and smooth · Wet + Dry Brush · Sold alone or as a set. |
 | 3-round-brush | For the blowout · The Round Brush · Natural boar bristles and a cork handle. (on concrete) |
-| 4-clip-ins | Wear as much as you need · Reserve Clip-Ins · Eight pieces of 100% virgin human hair. (dark Old Fashioned set, white text, like the Salon slide) |
-| 5-shop | Addendum Hair · Shop Addendum · Brushes, clip-ins and care for extensions. |
+| 4-double-shot | For the one with extensions · Double Shot · The leave-in made for extensions. |
+| 5-install-kit | For the stylist · Installation Tool Kit · Every essential install tool, in one case. (closed case on linen) |
+| 6-clip-ins | Wear as much as you need · Reserve Clip-Ins · Eight pieces of 100% virgin human hair. (dark Old Fashioned set, white text) |
+| 7-shop | Addendum Hair · Shop Addendum · Brushes, clip-ins and care for extensions. |
 
-CTA ideas: Shop brushes · Find your brush · Brush up · Shop the brushes · Shop clip-ins (frame 7).
+CTA ideas: Shop brushes · Find your brush · Brush up · Shop the brushes · Shop Double Shot (4) · Shop the kit (5) · Shop clip-ins (6) · Shop Addendum (7).

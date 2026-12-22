@@ -31,9 +31,8 @@ F = [
  ('2-one-a-week', s(url(LM_PH, 'hair-light.jpg'), 'Treatments we love', 'Gloss. Treat. <i>Trim.</i>',
    'Clear Gloss, Hair Botox or a Milbon treatment.', '', layout='low', pos='center')),
  ('3-treatments', treatments_frame([
-   ('For shine', 'Clear <i>Gloss.</i>', 'Zero damage shine, without changing your color.'),
    ('For strength', 'Hair <i>Botox.</i>', 'Restores moisture and shine. Lasts up to four weeks.'),
-   ('Made for your hair', 'Milbon <i>Professional.</i>', 'A treatment tailored to what your hair needs.'),
+   ('For shine', 'The Hair <i>Polish.</i>', 'Smooth, glossy lengths after the holidays.'),  # CONFIRM: no description on the services page
    ('For frizz', 'Keratin <i>Smoothing.</i>', 'Smoother, softer hair with far less frizz.')])),
  ('4-book', s(url(SALON_PH, 'lm-cut-blend.jpg'), 'January books are open', 'Start the year <i>right.</i>',
    'Book through the link in our bio.', '', layout='low', pos='center 25%')),

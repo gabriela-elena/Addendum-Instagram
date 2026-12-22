@@ -17,8 +17,8 @@ def s(*a, **k): return story('hair', *a, **k)
 F = [
  ('1-clip-ins', s(ph('blonde-denim.png'), 'Addendum Hair', 'Reserve<br><i>Clip-Ins</i>',
    'Instant length, no commitment.', '', layout='low', pos='center 20%', hpx=108, bpx=46)),
- ('2-shades', s(url(HERE, 'assets', 'clip-in-shades-stripes.jpg'), 'Find your match', 'Fifteen <i>shades</i>',
-   'From the lightest blonde to black.', '', layout='split', split_at=620, bg='#111110')),
+ ('2-shades', s(ph('shades/dark-n-stormy.jpg'), 'Find your match', 'Fifteen <i>shades</i>',
+   'From the lightest blonde to black.', '', layout='top', pos='center')),
  ('3-your-way', s(ph('clip-in-sets/mai-tai.jpg'), 'Wear as much as you need', 'Three or all <i>eight</i>',
    'Three for every day, all eight for volume.', '', layout='split', split_at=620, light=True, bg='#F7F6F2', size='1500px auto', pos='52% 0%')),
  ('4-day-night', s(ph('clip-in-sets/black-magic.jpg'), 'Clip in, clip out', 'All day, <i>not all night</i>',

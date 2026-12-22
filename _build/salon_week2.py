@@ -65,7 +65,7 @@ story('2-tue-3-feeling', s_full(sp('lm-happy-client.jpg'), 'Addendum Salon', 'Th
 
 # Wed 12/23: the products we use
 story('3-wed-1-milbon', s_full(sp('lm-milbon-row.jpg'), 'Milbon at Addendum', 'One of <i>the select few</i>',
-      'Addendum is one of the select salons in San Diego that carries Milbon Gold.', 'Shop Milbon'))
+      'Addendum is one of the select salons in San Diego that carries Milbon.', 'Shop Milbon'))
 story('3-wed-2-pair', s_band(sp('lm-milbon-pair.jpg'), 'Smooth &amp; Repair', 'Ask <i>your stylist</i>',
       'We’ll tell you which one your hair needs at your next visit.', BOOK))
 story('3-wed-3-oribe', s_type('Oribe at Addendum', 'The full line, <i>firsthand</i>',

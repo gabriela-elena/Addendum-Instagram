@@ -22,7 +22,7 @@ No stories or posts are planned for Thu 12/24 or Fri 12/25.
 |---|---|---|
 | Mon 12/21 | Last-minute gifts: Oribe gift sets and Milbon duos, Milbon Smooth, pick up at the salon | Shop gift sets |
 | Tue 12/22 | New Year's Eve: book your blowout, the Signature Blowout | Book your blowout (booking link) |
-| Wed 12/23 | Products we use: Milbon (Milbon Gold), Smooth and Repair, the full Oribe line | Shop Milbon / Book your appointment / Shop Oribe |
+| Wed 12/23 | Products we use: Milbon, Smooth and Repair, the full Oribe line | Shop Milbon / Book your appointment / Shop Oribe |
 | Sat 12/26 | New year, new color: consultation, Color & Blonding, January refresh | Book a consultation (booking link) |
 | Sun 12/27 | Extensions (tailored, made to blend) and memberships | Book your appointment |
 

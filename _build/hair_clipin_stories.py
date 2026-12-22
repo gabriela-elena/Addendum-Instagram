@@ -35,10 +35,6 @@ F = [
    'The 8<sup style="font-size:.55em">th</sup> piece is packed separately,<br>so you can check your match<br>before opening the main bag.', bg='#F6F4F0')),
  ('6-finish', s(ph('hair-curl.jpg'), 'The finish', 'Lies flat. <i>Blends in.</i>',
    'Natural looking length, body and movement.', '', layout='low', pos='center')),
- ('7-care', s(ph('products/doubleshot-editorial-lying.jpg'), 'Make them last', 'Up to a <i>year</i>',
-   'With a daily leave-in and gentle brushing.', '', layout='top', light=True, pos='center 60%')),
- ('8-shop', s(ph('clipins-set.jpg'), 'Addendum Hair', 'Shop <i>Clip-Ins</i>',
-   'Find your shade online.', '', layout='split', split_at=620, light=True, bg='#F4F3EF', pos='center 0%')),
 ]
 only = sys.argv[1] if len(sys.argv) > 1 else ''
 for n, b in F:

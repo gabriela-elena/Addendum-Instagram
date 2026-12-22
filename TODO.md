@@ -18,7 +18,7 @@ For the week of 2026-12-14.
 ### Gift guides (12/22–12/24), plan: gift-guide-2026-12-22.md
 - [ ] Addendum Salon: last-minute gift guide stories, 7 frames in salon-stories-gift-guide-last-minute/ (add CTAs and link stickers in Instagram; confirm pickup hours; gift card link on frame 7)
 - [ ] Addendum Hair: gift guide stories, 6 frames in hair-stories-gift-guide/ (add CTAs and link stickers in Instagram)
-- [ ] Addendum Hair: brush stories, 7 frames (6 brushes + clip-ins) in hair-stories-brushes/ (plan: hair-stories-brushes.md; add CTAs in Instagram)
+- [ ] Addendum Hair: brush stories, 5 frames (brushes + clip-ins) in hair-stories-brushes/ (plan: hair-stories-brushes.md; add CTAs in Instagram)
 - [ ] Addendum Hair: gift guide carousel post (5 slides, Tue 12/22) in hair-post-gift-guide-2026-12-22/
 
 ### Addendum Hair

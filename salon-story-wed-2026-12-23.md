@@ -6,7 +6,7 @@
 |---|---|
 | 1-blowout | One of life's little luxuries · The Signature / *Blowout.* · Fresh, polished and ready for the week. (bigger cover text) |
 | 2-your-style | Made for your hair · Sleek, soft or *volume.* · Every blowout is tailored to the style you love. |
-| 3-blowouts | Dark brown list: Every blowout · Signature *Blowout.* · Shampoo, scalp cleanse and a custom finish. / Made for extensions · Blowouts with *Extensions.* · Gentle at the attachments, with a seamless blend. / The tools matter · Boar bristle *brushes.* · For smoother, longer-lasting blowouts. / Every week · Blowout *Memberships.* · Freshly styled hair, every week. |
+| 3-memberships | Dark brown, no photo: Blowout Memberships · Four blowouts, / *every month.* · Freshly styled hair, every week. |
 | 4-book | Luxury, every week · Book your *blowout.* · Book through the link in our bio. |
 
 **Caption**

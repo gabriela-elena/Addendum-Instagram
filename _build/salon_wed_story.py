@@ -22,16 +22,17 @@ def list_frame(items, bg=DARK_BROWN):
       <div class="p" style="font-size:32px;margin-top:14px;white-space:nowrap">{body}</div></div>''' for i, (lab, head, body) in enumerate(items))
     return f'''<div class="cv" style="background:{bg}"><div class="a" style="left:96px;right:96px;top:50%;transform:translateY(-50%)">{rows}</div></div>'''
 
+def type_frame(label, head, body, bg=DARK_BROWN):
+    """Text only on the dark brown background."""
+    return f'''<div class="cv" style="background:{bg}"><div class="a" style="left:96px;right:96px;top:50%;transform:translateY(-50%)">
+  <div class="lb">{label}</div><div class="h">{head}</div><div style="margin-top:30px"><div class="p" style="white-space:nowrap">{body}</div></div></div></div>'''
+
 F = [
  ('1-blowout', s(shoot('Photo Jun 26 2026, 2 46 52 AM.jpg'), 'One of life’s little luxuries', 'The Signature<br><i>Blowout.</i>',
    'Fresh, polished and ready for the week.', '', layout='low', pos='center 30%', hpx=120, bpx=48, dim=.28)),
  ('2-your-style', s(shoot('Photo Jun 26 2026, 2 04 49 AM.jpg'), 'Made for your hair', 'Sleek, soft or <i>volume.</i>',
    'Every blowout is tailored to the style you love.', '', layout='low', pos='center 30%')),
- ('3-blowouts', list_frame([
-   ('Every blowout', 'Signature <i>Blowout.</i>', 'Shampoo, scalp cleanse and a custom finish.'),
-   ('Made for extensions', 'Blowouts with <i>Extensions.</i>', 'Gentle at the attachments, with a seamless blend.'),
-   ('The tools matter', 'Boar bristle <i>brushes.</i>', 'For smoother, longer-lasting blowouts.'),
-   ('Every week', 'Blowout <i>Memberships.</i>', 'Freshly styled hair, every week.')])),
+ ('3-memberships', type_frame('Blowout Memberships', 'Four blowouts,<br><i>every month.</i>', 'Freshly styled hair, every week.')),
  ('4-book', s(shoot('Photo Jun 26 2026, 2 08 54 AM.jpg'), 'Luxury, every week', 'Book your <i>blowout.</i>',
    'Book through the link in our bio.', '', layout='low', pos='center 30%')),
 ]

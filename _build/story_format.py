@@ -42,7 +42,7 @@ body{{background:{b['bg']};color:{b['fg']};-webkit-font-smoothing:antialiased}}
 .lt{{color:{b['fg_dk']}}} .lt .lb{{color:{b['sub_dk']}}} .lt .p{{color:{b['fg_dk']}}}
 """
 
-def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='cover', light=False, bg=None, split_at=720, img_bottom=None, size=None, text_top=300, blend=False, hpx=None, bpx=None):
+def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='cover', light=False, bg=None, split_at=720, img_bottom=None, size=None, text_top=300, blend=False, hpx=None, bpx=None, dim=0):
     b = SALON if brand == 'salon' else HAIR
     ov, gap = b['ov'], b['gap']
     hs = f' style="font-size:{hpx}px"' if hpx else ''
@@ -66,6 +66,8 @@ def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='
         shade = (f'<div class="a" style="inset:0;background:linear-gradient(to bottom,rgba({ov},.62) 0%,rgba({ov},.15) 38%,rgba({ov},.1) 70%,rgba({ov},.55) 100%)"></div>')
     else:
         shade = (f'<div class="a" style="inset:0;background:linear-gradient(to bottom,rgba({ov},.18) 0%,rgba({ov},.22) 40%,rgba({ov},.72) 100%)"></div>')
+    if dim:  # optional extra darkening over the whole photo (off by default)
+        shade += f'<div class="a" style="inset:0;background:rgba({ov},{dim})"></div>'
     if layout == 'mid':
         txt = (f'<div class="a" style="left:96px;right:96px;top:820px">{lab}</div>'
                f'<div class="a" style="left:96px;right:96px;bottom:{H - CTA_TOP + 50}px">{bod}</div>')

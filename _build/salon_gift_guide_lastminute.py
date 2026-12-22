@@ -24,7 +24,7 @@ G = [
  ('3-gold-line', s(url(HERE, 'assets', 'milbon-box-hand.jpg'), 'For the one who wants the best', 'Milbon <i>Gold line.</i>',
    'We’ll choose the best product for them.', 'Shop Milbon', layout='top', light=True)),
  ('4-clip-ins', s(url(PH, 'clip-in-sets', 'old-fashioned.jpg'), 'For the one with plans', 'Reserve <i>Clip-Ins.</i>',
-   'Our stylists help choose the shade.', 'Shop clip-ins', layout='mid', size='2300px auto', pos='52% 21%', bg='#F5F4F0')),
+   'Our stylists can help choose the shade.', 'Shop clip-ins', layout='mid', size='2300px auto', pos='52% 21%', bg='#F5F4F0')),
  ('5-has-everything', s(url(ORI, '01-gold-lust', '04-gold-lust-nourishing-hair-oil', '03-oribe-gold-lust-nourishing-hair-oil-PICKED.jpg'),
    'For the one who has everything', 'Oribe <i>Gold Lust.</i>', 'The Gold Lust Collection Set.', 'Shop Gold Lust', layout='top', light=True, pos='12% center', text_top=318)),
  ('6-oribe', s(url(HERE, 'assets', 'oribe-lineup.jpg'), 'For the Oribe lover', 'The full <i>Oribe line.</i>',

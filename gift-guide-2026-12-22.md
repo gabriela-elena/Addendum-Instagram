@@ -16,7 +16,7 @@ Images: `salon-stories-gift-guide-last-minute/`. Post them in file-name order, t
 | 1-last-minute | Last-minute gifts · Picked by / *who they are.* · Gifts from our shelves, ready to pick up. (photo: Milbon bottles on the shelf) | https://addendumsalon.square.site/shop/gift-sets/PKXJ6X676B2SSZJOQBTAIC2R |
 | 2-double-shot | For the one with extensions · Double *Shot.* · Leave-in for hair and extensions. (photo: Double Shot on pink) | https://addendumsalon.square.site/product/double-shot-leave-in-cocktail/239 |
 | 3-gold-line | For the one who wants the best · Milbon *Gold line.* · We'll choose the best product for them. (photo: hand holding a Milbon box) | https://addendumsalon.square.site/shop/milbon/QIBHFB3YODBCOFOTJHK2DZES |
-| 4-clip-ins | For the one with plans · Reserve *Clip-Ins.* · Our stylists help choose the shade. (photo: Old Fashioned clip-in set, white text) | https://addendumsalon.square.site/shop/addendum-clip-ins/65UIH4WE6PXFDQMQI5TVGTL5 |
+| 4-clip-ins | For the one with plans · Reserve *Clip-Ins.* · Our stylists can help choose the shade. (photo: Old Fashioned clip-in set, white text) | https://addendumsalon.square.site/shop/addendum-clip-ins/65UIH4WE6PXFDQMQI5TVGTL5 |
 | 5-has-everything | For the one who has everything · Oribe *Gold Lust.* · The Gold Lust Collection Set. | https://addendumsalon.square.site/product/oribe-gold-lust-collection-set/570 |
 | 6-oribe | For the Oribe lover · The full *Oribe line.* · Care and styling, on our shelves. (photo: Oribe line-up) | https://addendumsalon.square.site/shop/oribe/VMYO3PCCZYDHWK2EF3ERG4ND |
 | 7-gift-card | Can't decide? · Give an Addendum / *gift card.* · For their next appointment. (photo: blonde client in the salon) | Your gift card link (not found on the Square shop) |

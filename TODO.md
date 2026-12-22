@@ -34,3 +34,9 @@ For the week of 2026-12-14.
 - [ ] Confirm holiday hours and pickup days before the gift stories
 - [ ] Addendum Hair: memberships stories, 8 frames in addendum-hair/stories/memberships/ (add the memberships link to the stickers; save to a "Memberships" Highlight)
 - [ ] December plan: 20 Addendum Hair feed posts, 20 stylist feed posts, 15 stylist story sequences in plans/december-2026-content-plan.md (also in the planner's December plan tab). Confirm the salon handle (@addendumsalon vs @addendum.salon) and the year-end recap milestones
+
+## Coming up: Addendum Salon (plan: addendum-salon/copy/stories-2026-12-28-to-2027-01-02.md)
+- [ ] Mon 12/28 story: January at Addendum, 4 frames in addendum-salon/stories/mon-2026-12-28/
+- [ ] Wed 12/30 story: clip-ins at the salon, 4 frames in addendum-salon/stories/wed-2026-12-30/
+- [ ] Sat 1/2 story: Color & Blonding, 4 frames in addendum-salon/stories/sat-2027-01-02/
+- [ ] Addendum Hair: three new story days (next)

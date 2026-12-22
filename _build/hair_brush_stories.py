@@ -13,7 +13,7 @@ OUT = os.path.join(IG, 'hair-stories-brushes')
 def s(*a, **k): return story('hair', *a, **k)
 
 F = [
- ('1-brushes', s(url(HERE, 'assets', 'brushes-trio-wall.jpg'), 'The gift guide', 'Treat<br><i>your hair</i>',
+ ('1-brushes', s(url(HERE, 'assets', 'brushes-trio-wall.jpg'), 'You deserve something too', 'Treat<br><i>your hair</i>',
    'Shop your Addendum favorites.', '', layout='split', split_at=720, light=True, bg='#ACADB1', blend=True, size='2200px auto', pos='53% 42%', hpx=108, bpx=46)),
  ('2-wet-dry', s(url(HERE, 'assets', 'wet-dry-rotated.jpg'), 'Detangle and smooth', 'Wet + <i>Dry Brush</i>',
    'Sold alone or as a set.', '', layout='top', light=True)),

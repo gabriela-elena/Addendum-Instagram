@@ -8,7 +8,7 @@
 | 2-your-style | Made for your hair · Sleek, soft or *volume.* · Every blowout is tailored to the style you love. |
 | 3-freshly-washed | Freshly Washed / Professionally Styled / Effortlessly Polished, centered in EB Garamond at 78 px over the bottom waves of the Rob Roy clip-in set |
 | 4-memberships | Over the darkened woven swatch photo: Blowout *Memberships.* (one line) · Make every week feel like an occasion. Four blowouts every month, for freshly washed and styled hair every week (left-aligned) |
-| 5-book | Luxury, every week · Book your *blowout.* |
+| 5-book | Styled hair every week · Book your *blowout.* |
 
 **Caption**
 A Signature Blowout is one of life's little luxuries. Every one starts with a relaxing shampoo and scalp cleanse, then a finish in the style you love: smooth and sleek, soft movement or effortless volume.

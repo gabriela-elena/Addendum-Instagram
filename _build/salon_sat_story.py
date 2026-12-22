@@ -28,7 +28,7 @@ def type_frame(label, head, body, bg=DARK_BROWN):
 F = [
  ('1-fresh-start', s(url(SALON_PH, 'lm-blowout.jpg'), 'New year, healthy hair', 'A fresh <i>start.</i>',
    'Healthy hair starts at Addendum.', '', layout='low', pos='center 20%')),
- ('2-one-a-week', s(url(LM_PH, 'hair-light.jpg'), 'Treatments we love', 'Polish. Treat. <i>Trim.</i>',
+ ('2-one-a-week', s(url(LM_PH, 'hair-light.jpg'), 'Treatments we love', 'Polish. Treat. <i>Smooth.</i>',
    'The Hair Polish, Hair Botox or a Milbon treatment.', '', layout='low', pos='center')),
  ('3-treatments', treatments_frame([
    ('For strength', 'Hair <i>Botox.</i>', 'Restores moisture and shine. Lasts up to four weeks.'),

@@ -54,7 +54,7 @@ def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='
         bot = img_bottom or H
         pic = f'''<div class="a" style="left:0;right:0;top:{split_at}px;height:{bot - split_at}px;background:{bg or b['bg']} url('{img}') {pos}/{size or fit} no-repeat"></div>'''
         shade = (f'<div class="a" style="left:0;right:0;bottom:0;height:480px;background:linear-gradient(to top,rgba({ov},.7),rgba({ov},0))"></div>'
-                 if bot == H and fit == 'cover' else '')
+                 if bot == H and fit == 'cover' and not light else '')
         if blend:  # soften the seam between the solid block and the photo
             shade += f'<div class="a" style="left:0;right:0;top:{split_at}px;height:220px;background:linear-gradient(to bottom,{bg or b["bg"]},transparent)"></div>'
         return f'''<div class="{cls}" style="background:{bg or b['bg']}">{pic}{shade}

@@ -8,7 +8,7 @@ The photos are real product shots and the blonde-in-denim model shot. There are 
 |---|---|---|
 | 1-clip-ins | Addendum Hair · Reserve / Clip-Ins · Instant length, no commitment. | Shop clip-ins |
 | 2-shades | Find your match · Fifteen shades · From the lightest blonde to black. (close-up of the Dark-n-Stormy shade) | Find your shade |
-| 3-your-way | Wear as much as you need · Three or all eight · Three for every day, all eight for volume. | Shop clip-ins |
+| 3-your-way | Wear as much as you need · Three or all · Three for every day, all for full volume. | Shop clip-ins |
 | 4-day-night | Clip in, clip out · All day, not all night · Wear them all day, take them out at night. | Shop clip-ins |
 | 5-test-piece | Not sure of your shade? · Test the 8th piece · Packed separately, so you can check the match. | Find your shade |
 | 6-quality | Reserve quality · No silicone coating · Aligned cuticles that move like your own. | Shop clip-ins |

@@ -1,6 +1,6 @@
 # Addendum Hair: Feed Posts
 
-Week of Mon 12/14 – Sun 12/20, 2026. There are four educational carousels. The images are in `hair-posts-week-2026-12-14/` (1080 × 1350, 4:5). Post the slides of each carousel in file-name order. To change them, edit and run `_build/hair_posts.py`.
+Week of Mon 12/14 – Sun 12/20, 2026. There are four educational carousels. The images are in `addendum-hair/posts/week-2026-12-14/` (1080 × 1350, 4:5). Post the slides of each carousel in file-name order. To change them, edit and run `_build/hair_posts.py`.
 
 Every cover is photo-first with a short title, so the grid stays clean. The inside slides do the teaching.
 

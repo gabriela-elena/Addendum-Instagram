@@ -9,8 +9,8 @@ Run:  python3 salon_week2.py [filter]
 import os, sys
 from common import IG, HERE, esc, url, sp, render, LM_PH
 
-OUT_S = os.path.join(IG, 'salon-stories-week-2026-12-21')
-OUT_P = os.path.join(IG, 'salon-posts-week-2026-12-21')
+OUT_S = os.path.join(IG, 'addendum-salon/stories/week-2026-12-21')
+OUT_P = os.path.join(IG, 'addendum-salon/posts/week-2026-12-21')
 def lm(n): return url(LM_PH, n + '.jpg')
 K, K2, F, TAN, BRN, RUST = '#1C1712', '#14110E', '#EAEBDB', '#B8A18C', '#6B5545', '#5A2C1A'
 

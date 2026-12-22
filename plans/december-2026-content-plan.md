@@ -141,7 +141,7 @@ Order through the Stylist Hub, link in bio.
 ### Week 3: Dec 14 to 20
 
 **Mon Dec 14 · Carousel (7 slides) · Clip-in launch**
-Concept: Clip-in facts, all in one place. (Images ready: hair-posts-week-2026-12-14/2b-thu-clip-in-facts)
+Concept: Clip-in facts, all in one place. (Images ready: addendum-hair/posts/week-2026-12-14/2b-thu-clip-in-facts)
 Shot: The finished clip-in facts carousel: 18 inches, 8 pieces, 120 g, Piece no. 8, 15 shades, up to a year.
 ```
 Clip-in facts, all in one place.

@@ -7,7 +7,7 @@ Every feed post caption in one place. Copy the text inside each block. The image
 # ADDENDUM HAIR: week of 12/14
 
 ## Mon 12/14: How to clip in
-Images: `hair-posts-week-2026-12-14/1-mon-how-to-clip-in-1…4`
+Images: `addendum-hair/posts/week-2026-12-14/1-mon-how-to-clip-in-1…4`
 ```
 Three steps, five minutes.
 
@@ -21,7 +21,7 @@ Save this for your first wear 🤍
 ```
 
 ## Wed 12/16: Memberships
-Images: `hair-posts-week-2026-12-14/2-wed-memberships-1…5`
+Images: `addendum-hair/posts/week-2026-12-14/2-wed-memberships-1…5`
 ```
 Pick your pour.
 
@@ -37,7 +37,7 @@ Find your membership through the link in bio.
 ```
 
 ## Thu 12/17: Clip-in facts (NEW)
-Images: `hair-posts-week-2026-12-14/2b-thu-clip-in-facts-1…7`
+Images: `addendum-hair/posts/week-2026-12-14/2b-thu-clip-in-facts-1…7`
 ```
 Clip-in facts, all in one place 📌
 
@@ -54,7 +54,7 @@ Which fact surprised you? Tell us below 👇
 ```
 
 ## Fri 12/18: Four ways to wear extensions
-Images: `hair-posts-week-2026-12-14/3-fri-four-ways-1…5`
+Images: `addendum-hair/posts/week-2026-12-14/3-fri-four-ways-1…5`
 ```
 Four ways to wear extensions.
 
@@ -71,7 +71,7 @@ Which one are you? Tell us below.
 ```
 
 ## Sun 12/20: Extension care
-Images: `hair-posts-week-2026-12-14/4-sun-extension-care-1…5`
+Images: `addendum-hair/posts/week-2026-12-14/4-sun-extension-care-1…5`
 ```
 Extension care, with Double Shot and the brushes.
 
@@ -91,7 +91,7 @@ Shop Double Shot and the brushes through the link in bio.
 # ADDENDUM HAIR: week of 12/21
 
 ## Mon 12/21: Why extensions need a leave-in
-Images: `hair-posts-week-2026-12-21/1-mon-leave-in-1…4`
+Images: `addendum-hair/posts/week-2026-12-21/1-mon-leave-in-1…4`
 ```
 Your extensions can't make their own moisture.
 
@@ -106,7 +106,7 @@ Swipe for the how-to →
 ```
 
 ## Sat 12/26: Brushing extensions
-Images: `hair-posts-week-2026-12-21/3-sat-brushing-1…4`
+Images: `addendum-hair/posts/week-2026-12-21/3-sat-brushing-1…4`
 ```
 Three rules for brushing extensions:
 
@@ -120,7 +120,7 @@ Save this for your next wash day 📌
 ```
 
 ## Sun 12/27: Hair close-up
-Images: `hair-posts-week-2026-12-21/4-sun-hair`
+Images: `addendum-hair/posts/week-2026-12-21/4-sun-hair`
 ```
 100% virgin human hair. Aligned cuticles. No silicone coating.
 
@@ -136,7 +136,7 @@ Care for them well and they'll last up to a year.
 # ADDENDUM SALON: week of 12/21
 
 ## Mon 12/21: The salon
-Images: `salon-posts-week-2026-12-21/1-mon-salon`
+Images: `addendum-salon/posts/week-2026-12-21/1-mon-salon`
 ```
 Our last week of the year, and the chairs are filling up.
 
@@ -146,7 +146,7 @@ New Year's Eve plans? Book a Signature Blowout before the 31st, link in bio.
 ```
 
 ## Tue 12/15: The Blowout Membership
-Images: `salon-posts-week-2026-12-21/1b-tue-blowout-membership-1…2`
+Images: `addendum-salon/posts/week-2026-12-21/1b-tue-blowout-membership-1…2`
 ```
 Luxury shouldn't be reserved for special occasions.
 
@@ -159,7 +159,7 @@ Ask us at your next visit, or book through the link in bio.
 ```
 
 ## Wed 12/23: The gift edit
-Images: `salon-posts-week-2026-12-21/2-wed-gift-edit-1…3`
+Images: `addendum-salon/posts/week-2026-12-21/2-wed-gift-edit-1…3`
 ```
 Last-minute, never last-minded.
 
@@ -174,7 +174,7 @@ Order online and pick up at the salon. Need help choosing? Call us and we'll put
 ```
 
 ## Sat 12/26: The consultation
-Images: `salon-posts-week-2026-12-21/3-sat-consultation-1…4`
+Images: `addendum-salon/posts/week-2026-12-21/3-sat-consultation-1…4`
 ```
 We don't begin with services. We begin with you.
 
@@ -189,7 +189,7 @@ Every transformation at Addendum starts here. Book your consultation for the new
 ```
 
 ## Sun 12/27: The Signature Blowout
-Images: `salon-posts-week-2026-12-21/4-sun-blowout`
+Images: `addendum-salon/posts/week-2026-12-21/4-sun-blowout`
 ```
 A Signature Blowout is one of life's little luxuries.
 
@@ -203,7 +203,7 @@ Ring in 2027 with yours. Book now, link in bio.
 # ADDENDUM HAIR: after New Year
 
 ## Sat 1/2: The Dry Brush (moved from 12/23)
-Images: `hair-posts-week-2026-12-21/2-wed-dry-brush`
+Images: `addendum-hair/posts/week-2026-12-21/2-wed-dry-brush`
 ```
 Wet brush or dry brush?
 

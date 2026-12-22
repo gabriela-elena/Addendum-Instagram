@@ -9,7 +9,7 @@ import story_format
 from story_format import story, css
 from common import IG, PH, url, render
 story_format.SHOW_CTA = False
-OUT = os.path.join(IG, 'salon-stories-wed-2026-12-23')
+OUT = os.path.join(IG, 'addendum-salon/stories/wed-2026-12-23')
 LMD = '/Users/lisahadesktop/Documents/AddendumHair/AddendumHair_Photos/Addendum_LaurenMonet/'
 def shoot(name): return 'file://' + urllib.parse.quote(LMD + name)
 def s(*a, **k): return story('salon', *a, **k)

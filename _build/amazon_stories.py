@@ -7,7 +7,7 @@ import os
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stories.py')).read()
 exec(src.split('# ------------------------------------------------------------ Mon 12/14')[0])
 exec('SCALE' + src.split('\nSCALE', 1)[1].split('for n, b in FRAMES')[0])
-OUT = os.path.join(os.path.dirname(HERE), 'hair-stories-amazon-2026-12-15'); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(os.path.dirname(HERE), 'addendum-hair/stories/amazon-2026-12-15'); os.makedirs(OUT, exist_ok=True)
 CU = lambda s: url(CLIP, 'square-clip-closeup-photos', s + '-clip-closeup.jpg')
 # full-bleed photos, short lines (user, 2026-12-15: no cream frames, less text)
 frame('1-now-on-amazon', full(ph('blonde-denim.png'), 'Addendum Hair', 'Now on Amazon', pos='center 25%', hpx=140))

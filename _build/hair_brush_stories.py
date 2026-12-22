@@ -9,7 +9,7 @@ import story_format
 from story_format import story, css
 from common import IG, HERE, ph, url, render
 story_format.SHOW_CTA = False
-OUT = os.path.join(IG, 'hair-stories-brushes')
+OUT = os.path.join(IG, 'addendum-hair/stories/brushes')
 def s(*a, **k): return story('hair', *a, **k)
 
 F = [

@@ -11,7 +11,7 @@ from story_format import story, css, CTA_TOP
 story_format.SHOW_CTA = False  # the user adds the CTAs in Instagram
 from common import esc
 
-OUT = os.path.join(IG, 'salon-stories-gift-guide-last-minute')
+OUT = os.path.join(IG, 'addendum-salon/stories/gift-guide-last-minute')
 MIL = os.path.join(SALON_PH, 'Milbon-product-photos')
 ORI = os.path.join(SALON_PH, 'Oribe-product-photos')
 def s(*a, **k): return story('salon', *a, **k)

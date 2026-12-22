@@ -1,6 +1,6 @@
 # Addendum Hair: Memberships Stories
 
-The images are in `hair-memberships-stories/` (8 frames, 1080 × 1920). To change them, edit and run `_build/hair_memberships.py`.
+The images are in `addendum-hair/stories/memberships/` (8 frames, 1080 × 1920). To change them, edit and run `_build/hair_memberships.py`.
 
 Every frame ends with a CTA, and the link sticker goes just under it. The numbers come from the Addendum Memberships page.
 

@@ -52,7 +52,7 @@ Book a color consultation online, link in bio.
 ```
 
 ### 3. Membership guide (carousel, 6 slides)
-`salon-membership-guide/` (cover in the grid: `1-cover.jpg`)
+`addendum-salon/stories/membership-guide/` (cover in the grid: `1-cover.jpg`)
 **A**
 ```
 Luxury shouldn't be reserved for special occasions.
@@ -237,4 +237,4 @@ Book with your stylist online, link in bio.
 
 ## Extra photos
 
-More posts from the shoot are in `salon-grid/` and in the planner's swap-in tray. Ask for captions if you swap any in.
+More posts from the shoot are in `addendum-salon/grid/` and in the planner's swap-in tray. Ask for captions if you swap any in.

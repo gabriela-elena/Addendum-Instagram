@@ -297,5 +297,5 @@ for sec, title in [('A', 'A. Addendum Hair: 20 feed posts'), ('B', 'B. Addendum 
                 md += [f"**{x['fmt']} · {x['concept']}**", f"Shot: {x['shot']}", '```', x['cap'], '```', '']
             else:
                 md += [f"**{x['title']}**"] + [f"{i+1}. {s}" for i, s in enumerate(x['slides'])] + [f"Sticker: {x['sticker']}", '']
-(HERE.parent / 'december-2026-content-plan.md').write_text('\n'.join(md))
+(HERE.parent / 'plans/december-2026-content-plan.md').write_text('\n'.join(md))
 print(len(A), len(B), len(C), sum(p['tag'] == 'Clip-in launch' for p in A), 'clip-in posts')

@@ -8,7 +8,7 @@ Run:  python3 salon_stories.py [filter]
 import os, sys
 from common import IG, esc, ph, sp, render
 
-OUT = os.path.join(IG, 'salon-stories-week-2026-12-14')
+OUT = os.path.join(IG, 'addendum-salon/stories/week-2026-12-14')
 W, H = 1080, 1920
 K, K2, F, TAN, BRN, RUST = '#1C1712', '#14110E', '#EAEBDB', '#B8A18C', '#6B5545', '#5A2C1A'
 CSS = f"""

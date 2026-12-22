@@ -6,7 +6,7 @@ import os
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stories.py')).read()
 exec(src.split('# ------------------------------------------------------------ Mon 12/14')[0])
 exec('SCALE' + src.split('\nSCALE', 1)[1].split('for n, b in FRAMES')[0])
-OUT = os.path.join(os.path.dirname(HERE), 'hair-stories-amazon-home'); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(os.path.dirname(HERE), 'addendum-hair/stories/amazon-home'); os.makedirs(OUT, exist_ok=True)
 SW = ["Bee's Knees", 'Prosecco', 'Mint Julep', 'Whiskey Sour', "Dark N' Stormy", 'Black Magic']
 def sw(n):
     b = n.lower().replace("'", '').replace(' ', '-')

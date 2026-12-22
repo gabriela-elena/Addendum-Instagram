@@ -1,6 +1,6 @@
 # Addendum Hair: Brush Stories
 
-7 frames, 1080 × 1920, in `hair-stories-brushes/`. Post them in file-name order. The text sits on clear background, never over the product.
+7 frames, 1080 × 1920, in `addendum-hair/stories/brushes/`. Post them in file-name order. The text sits on clear background, never over the product.
 
 There's no CTA on the frames: add your own CTA and link sticker in Instagram. To change the frames, edit and run `_build/hair_brush_stories.py`.
 

@@ -10,8 +10,8 @@ import story_format
 from story_format import story, css as story_css
 story_format.SHOW_CTA = False  # the user adds the CTAs in Instagram
 
-OUT_S = os.path.join(IG, 'hair-stories-gift-guide')
-OUT_P = os.path.join(IG, 'hair-post-gift-guide-2026-12-22')
+OUT_S = os.path.join(IG, 'addendum-hair/stories/gift-guide-2026-12-22')
+OUT_P = os.path.join(IG, 'addendum-hair/posts/gift-guide-2026-12-22')
 def s(*a, **k): return story('hair', *a, **k)
 CREAM = '#F6F4EF'
 

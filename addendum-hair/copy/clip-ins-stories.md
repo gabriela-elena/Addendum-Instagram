@@ -1,6 +1,6 @@
 # Addendum Hair: Clip-In Stories
 
-6 frames, 1080 × 1920, in `hair-stories-clip-ins/`. Post them in file-name order. There's no CTA on the frames, so add your own CTA and link sticker in Instagram. To change the frames, edit and run `_build/hair_clipin_stories.py`.
+6 frames, 1080 × 1920, in `addendum-hair/stories/clip-ins/`. Post them in file-name order. There's no CTA on the frames, so add your own CTA and link sticker in Instagram. To change the frames, edit and run `_build/hair_clipin_stories.py`.
 
 The photos are real product shots and the blonde-in-denim model shot. There are no AI on-hair images.
 

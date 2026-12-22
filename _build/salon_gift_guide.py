@@ -8,7 +8,7 @@ src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'salon_week2
 exec(src.split('# ---------------------------------------------------------------- stories')[0])
 LMD = '/Users/lisahadesktop/Documents/AddendumHair/AddendumHair_Photos/Addendum_LaurenMonet/'
 def shoot(name): return 'file://' + urllib.parse.quote(LMD + name)
-OUT = os.path.join(IG, 'salon-stories-gift-guide')
+OUT = os.path.join(IG, 'addendum-salon/stories/gift-guide-2026-12-18')
 F_ = {  # shoot photos, by file name
  'flatlay': 'Photo Jun 26 2026, 3 55 18 AM.jpg', 'milbon': 'Photo May 03 2026, 6 20 10 AM.jpg',
  'brush': 'Photo Mar 17 2026, 3 50 12 AM.jpg', 'ds': 'Photo Apr 14 2026, 6 01 05 AM.jpg', 'reception': 'Photo Jun 26 2026, 2 50 56 AM.jpg'}

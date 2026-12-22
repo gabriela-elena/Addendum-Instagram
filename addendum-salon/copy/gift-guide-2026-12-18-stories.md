@@ -1,6 +1,6 @@
 # Addendum Salon: Gift Guide Stories
 
-6 frames, 1080 × 1920, in the Salon story look. Images: `salon-stories-gift-guide/`. Post them in file-name order. Each frame ends with a CTA and an arrow: put the link sticker just under the arrow.
+6 frames, 1080 × 1920, in the Salon story look. Images: `addendum-salon/stories/gift-guide-2026-12-18/`. Post them in file-name order. Each frame ends with a CTA and an arrow: put the link sticker just under the arrow.
 
 All photos are from the Lauren Monet shoot. Everything is ordered online and picked up at the salon. To change the frames, edit and run `_build/salon_gift_guide.py`.
 

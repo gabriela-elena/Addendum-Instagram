@@ -14,14 +14,14 @@ IMG = OUT / 'img'
 IMG.mkdir(parents=True, exist_ok=True)
 
 SETS = [  # (brand, folder, week start)
-    ('hair', 'hair-posts-week-2026-12-14', '2026-12-14'),
-    ('hair', 'hair-posts-week-2026-12-21', '2026-12-21'),
-    ('salon', 'salon-posts-week-2026-12-21', '2026-12-21'),
+    ('hair', 'addendum-hair/posts/week-2026-12-14', '2026-12-14'),
+    ('hair', 'addendum-hair/posts/week-2026-12-21', '2026-12-21'),
+    ('salon', 'addendum-salon/posts/week-2026-12-21', '2026-12-21'),
 ]
 DAYS = {'mon': 0, 'tue': 1, 'wed': 2, 'thu': 3, 'fri': 4, 'sat': 5, 'sun': 6}
 
 # captions: "## Mon 12/14: Title" / "Images: `folder/stem…`" / ```caption```
-text = (IG / 'captions-copy-paste.md').read_text()
+text = (IG / 'addendum-hair/copy/captions-copy-paste.md').read_text()
 caps = {}
 for m in re.finditer(r'## \w+ (\d+)/(\d+): ([^\n]+)\nImages: `([^`]+)`\n```\n(.*?)```', text, re.S):
     mo, dd, title, img, cap = m.groups()

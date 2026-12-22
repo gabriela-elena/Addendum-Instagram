@@ -1,6 +1,6 @@
 # Addendum Salon: Stories
 
-Week of Mon 12/14 – Sun 12/20, 2026. The images are in `salon-stories-week-2026-12-14/` (1080 × 1920). They use the salon look: dark browns, EB Garamond and DM Mono. To change them, edit and run `_build/salon_stories.py`.
+Week of Mon 12/14 – Sun 12/20, 2026. The images are in `addendum-salon/stories/week-2026-12-14/` (1080 × 1920). They use the salon look: dark browns, EB Garamond and DM Mono. To change them, edit and run `_build/salon_stories.py`.
 
 The copy comes from the salon home page (services) and the Square shop pages (Oribe, Milbon).
 

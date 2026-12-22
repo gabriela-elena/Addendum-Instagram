@@ -9,7 +9,7 @@ Run:  python3 hair_memberships.py [filter]
 import os, sys
 from common import IG, HERE, esc, url, ph, render, LM_PH
 
-OUT = os.path.join(IG, 'hair-memberships-stories')
+OUT = os.path.join(IG, 'addendum-hair/stories/memberships')
 def lm(n): return url(LM_PH, n + '.jpg')
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}

@@ -7,7 +7,7 @@ Run:  python3 salon_gift_card.py
 import os
 from common import IG, HERE, url, render
 
-OUT = os.path.join(IG, 'salon-gift-card')
+OUT = os.path.join(IG, 'addendum-salon/gift-card')
 LOGO = url(HERE, 'assets', 'addendum-salon-logo.png')
 W, H = 2100, 1322
 css = f"""

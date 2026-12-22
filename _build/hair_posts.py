@@ -8,7 +8,7 @@ Run:  python3 hair_posts.py [filter]
 import os, sys
 from common import IG, CLIP, HERE, esc, url, ph, render, LM_PH
 
-OUT = os.path.join(IG, 'hair-posts-week-2026-12-14')
+OUT = os.path.join(IG, 'addendum-hair/posts/week-2026-12-14')
 W, H = 1080, 1350
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}

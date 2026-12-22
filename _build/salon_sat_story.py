@@ -9,7 +9,7 @@ import story_format
 from story_format import story, css
 from common import IG, url, render, SALON_PH, LM_PH
 story_format.SHOW_CTA = False
-OUT = os.path.join(IG, 'salon-stories-sat-2026-12-26')
+OUT = os.path.join(IG, 'addendum-salon/stories/sat-2026-12-26')
 def s(*a, **k): return story('salon', *a, **k)
 DARK_BROWN = '#2A1E16'
 

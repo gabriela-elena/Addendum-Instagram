@@ -9,7 +9,7 @@ The exact text on every story frame, in order, for rebuilding the stories in Can
 ---
 
 ## Addendum Hair: clip-in stories, week of 12/14
-Images: `clip-in-stories-week-2026-12-14/`
+Images: `addendum-hair/stories/clip-ins-week-2026-12-14/`
 
 **1-mon-1-meet**
 - Label: New on the menu
@@ -181,7 +181,7 @@ Images: `clip-in-stories-week-2026-12-14/`
 ---
 
 ## Addendum Hair: stories, week of 12/21
-Images: `hair-stories-week-2026-12-21/`
+Images: `addendum-hair/stories/week-2026-12-21/`
 
 **1-mon-1-made-for-extensions**
 - Label: Double Shot
@@ -276,7 +276,7 @@ Images: `hair-stories-week-2026-12-21/`
 ---
 
 ## Addendum Hair: memberships stories
-Images: `hair-memberships-stories/`
+Images: `addendum-hair/stories/memberships/`
 
 **1-pick-your-pour**
 - Label: Addendum Memberships
@@ -350,7 +350,7 @@ Images: `hair-memberships-stories/`
 ---
 
 ## Addendum Salon: stories, week of 12/14
-Images: `salon-stories-week-2026-12-14/`
+Images: `addendum-salon/stories/week-2026-12-14/`
 
 **1-book-1-december**
 - Label: Addendum Salon · San Diego
@@ -448,7 +448,7 @@ Images: `salon-stories-week-2026-12-14/`
 ---
 
 ## Addendum Salon: stories, week of 12/21
-Images: `salon-stories-week-2026-12-21/`
+Images: `addendum-salon/stories/week-2026-12-21/`
 
 **1-mon-1-gifts**
 - Label: Last-minute gifts

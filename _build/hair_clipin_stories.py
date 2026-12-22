@@ -11,7 +11,7 @@ import story_format
 from story_format import story, css
 from common import IG, HERE, ph, url, render
 story_format.SHOW_CTA = False
-OUT = os.path.join(IG, 'hair-stories-clip-ins')
+OUT = os.path.join(IG, 'addendum-hair/stories/clip-ins')
 def s(*a, **k): return story('hair', *a, **k)
 
 def side_by_side(img, label, head, body, bg):

@@ -5,8 +5,8 @@
 import os
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'salon_week2.py')).read()
 exec(src.split('# ---------------------------------------------------------------- stories')[0])
-OUT = os.path.join(IG, 'salon-membership-guide')
-G = os.path.join(IG, 'salon-grid')
+OUT = os.path.join(IG, 'addendum-salon/stories/membership-guide')
+G = os.path.join(IG, 'addendum-salon/grid')
 def g(n): return url(G, n + '.jpg')
 def mono(t, px=24, c=None): return f'<div class="mo" style="font-size:{px}px{";color:"+c if c else ""}">{t}</div>'
 def slide(img, pos, label, name, price, lines, note=''):

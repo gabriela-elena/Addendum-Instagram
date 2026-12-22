@@ -9,8 +9,8 @@ Run:  python3 hair_week2.py [filter]
 import os, sys
 from common import IG, HERE, esc, url, ph, render, LM_PH
 
-OUT_S = os.path.join(IG, 'hair-stories-week-2026-12-21')
-OUT_P = os.path.join(IG, 'hair-posts-week-2026-12-21')
+OUT_S = os.path.join(IG, 'addendum-hair/stories/week-2026-12-21')
+OUT_P = os.path.join(IG, 'addendum-hair/posts/week-2026-12-21')
 def lm(n): return url(LM_PH, n + '.jpg')
 
 def css(w, h): return f"""

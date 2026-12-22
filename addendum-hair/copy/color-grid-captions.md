@@ -1,6 +1,6 @@
 # Addendum Hair: Color Posts for the Grid
 
-Six new posts to bring color into the grid, plus three ice blue and yellow alternates to swap in. Images: `hair-posts-color-grid/`, all 1080x1350.
+Six new posts to bring color into the grid, plus three ice blue and yellow alternates to swap in. Images: `addendum-hair/posts/color-grid/`, all 1080x1350.
 
 Three caption options per post (two for the alternates). Pick one, then add that post's hashtags at the end.
 
@@ -276,7 +276,7 @@ Every post should sell something. Tag the product in the post, and end the capti
 
 ## Clip-in posts added to the grid
 
-These four reuse the clip-in carousel covers from the week of 12/14. Their captions are in `captions-copy-paste.md` (How to clip in, Clip-in facts) and `clip-in-posts-week-2026-12-14.md` (The weft, explained; Clip-in care). Add the shop line to each.
+These four reuse the clip-in carousel covers from the week of 12/14. Their captions are in `addendum-hair/copy/captions-copy-paste.md` (How to clip in, Clip-in facts) and `addendum-hair/copy/clip-ins-week-2026-12-14-posts.md` (The weft, explained; Clip-in care). Add the shop line to each.
 
 | Post | Product to tag | Shop line |
 |---|---|---|

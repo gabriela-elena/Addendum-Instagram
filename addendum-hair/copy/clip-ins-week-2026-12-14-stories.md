@@ -94,7 +94,7 @@ Story video is 9:16, so take new phone video wherever a frame says "video".
 ---
 
 ## Finished frames
-The images are in `clip-in-stories-week-2026-12-14/` (1080 × 1920, 28 frames, named day-frame). To change them, edit and run `_build/stories.py`.
+The images are in `addendum-hair/stories/clip-ins-week-2026-12-14/` (1080 × 1920, 28 frames, named day-frame). To change them, edit and run `_build/stories.py`.
 
 Add these in Instagram when you post:
 - **Link sticker** under every "Shop … ↓" line: Mon 3, Tue 3, Wed 3, Thu 2–3, Fri 1–4, Sat 1–4, Sun 1, 2 and 4

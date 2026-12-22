@@ -9,7 +9,7 @@ These stories use the new editorial format: a full photo, a small label, a headl
 
 ## Addendum Salon: Last-minute gift guide (7 stories)
 
-Images: `salon-stories-gift-guide-last-minute/`. Post them in file-name order, today or tomorrow, and add them to the "Gift Guide" Highlight. This is a second set after the 12/18 gift guide, so the photos and products are different.
+Images: `addendum-salon/stories/gift-guide-last-minute/`. Post them in file-name order, today or tomorrow, and add them to the "Gift Guide" Highlight. This is a second set after the 12/18 gift guide, so the photos and products are different.
 
 | Frame | Text on the frame | Link sticker |
 |---|---|---|
@@ -32,7 +32,7 @@ Sticker ideas: on frame 1, a poll ("For them" / "For me"). On frame 1, you could
 
 ## Addendum Hair: Gift guide (6 stories)
 
-Images: `hair-stories-gift-guide/`. Post them in file-name order and add them to a "Gift Guide" Highlight. Choose the link for each sticker: your Amazon store, Square or your website.
+Images: `addendum-hair/stories/gift-guide-2026-12-22/`. Post them in file-name order and add them to a "Gift Guide" Highlight. Choose the link for each sticker: your Amazon store, Square or your website.
 
 | Frame | Text on the frame | Suggested CTA |
 |---|---|---|
@@ -49,7 +49,7 @@ Images: `hair-stories-gift-guide/`. Post them in file-name order and add them to
 
 ## Addendum Hair: Feed post, Tue 12/22 (carousel, 5 slides)
 
-Images: `hair-post-gift-guide-2026-12-22/`. Post the slides in file-name order. The cover is a photo with no text.
+Images: `addendum-hair/posts/gift-guide-2026-12-22/`. Post the slides in file-name order. The cover is a photo with no text.
 
 **Caption**
 The Addendum gift guide, by who you're shopping for:

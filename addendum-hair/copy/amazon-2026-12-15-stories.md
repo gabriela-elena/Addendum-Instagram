@@ -1,6 +1,6 @@
 # Addendum Hair: Amazon Stories, Tue 12/15
 
-6 frames, 1080 × 1920, in the Addendum Hair look, full-bleed photos with short lines. Images: `hair-stories-amazon-2026-12-15/`. Post them in file-name order. To change them, edit and run `_build/amazon_stories.py`.
+6 frames, 1080 × 1920, in the Addendum Hair look, full-bleed photos with short lines. Images: `addendum-hair/stories/amazon-2026-12-15/`. Post them in file-name order. To change them, edit and run `_build/amazon_stories.py`.
 
 Frames with a "↓" CTA get a link sticker just under the arrow, linking to the Addendum Hair store on Amazon. The store link isn't saved anywhere in the project, so paste it in when you add the stickers.
 

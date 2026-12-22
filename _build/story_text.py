@@ -4,11 +4,11 @@ import os, re
 from html.parser import HTMLParser
 from common import IG, TMP
 
-SETS = [('Addendum Hair: clip-in stories, week of 12/14', 'clip-in-stories-week-2026-12-14'),
-        ('Addendum Hair: stories, week of 12/21', 'hair-stories-week-2026-12-21'),
-        ('Addendum Hair: memberships stories', 'hair-memberships-stories'),
-        ('Addendum Salon: stories, week of 12/14', 'salon-stories-week-2026-12-14'),
-        ('Addendum Salon: stories, week of 12/21', 'salon-stories-week-2026-12-21')]
+SETS = [('Addendum Hair: clip-in stories, week of 12/14', 'addendum-hair/stories/clip-ins-week-2026-12-14'),
+        ('Addendum Hair: stories, week of 12/21', 'addendum-hair/stories/week-2026-12-21'),
+        ('Addendum Hair: memberships stories', 'addendum-hair/stories/memberships'),
+        ('Addendum Salon: stories, week of 12/14', 'addendum-salon/stories/week-2026-12-14'),
+        ('Addendum Salon: stories, week of 12/21', 'addendum-salon/stories/week-2026-12-21')]
 ROLE = [('cta', 'CTA'), ('pr', 'Price'), ('lb', 'Label'), ('mo', 'Label'), ('h', 'Headline'), ('g', 'Body'), ('p', 'Body'), ('li', 'Body'), ('n', 'Counter')]
 
 class P(HTMLParser):
@@ -54,5 +54,5 @@ for title, folder in SETS:
             if role == 'Counter' or not t: continue
             lines.append(f'- {role}: {t}')
         lines.append('')
-open(os.path.join(IG, 'story-text.md'), 'w').write('\n'.join(lines))
+open(os.path.join(IG, 'plans/story-text.md'), 'w').write('\n'.join(lines))
 print('ok')

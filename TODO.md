@@ -39,4 +39,9 @@ For the week of 2026-12-14.
 - [ ] Mon 12/28 story: January at Addendum, 4 frames in addendum-salon/stories/mon-2026-12-28/
 - [ ] Wed 12/30 story: clip-ins at the salon, 4 frames in addendum-salon/stories/wed-2026-12-30/
 - [ ] Sat 1/2 story: Color & Blonding, 4 frames in addendum-salon/stories/sat-2027-01-02/
-- [ ] Addendum Hair: three new story days (next)
+
+## Coming up: Addendum Hair (plan: addendum-hair/copy/stories-2026-12-28-to-2027-01-02.md)
+- [ ] Mon 12/28 story: memberships, 4 frames in addendum-hair/stories/mon-2026-12-28/
+- [ ] Wed 12/30 story: find your shade, 4 frames in addendum-hair/stories/wed-2026-12-30/
+- [ ] Sat 1/2 story: ways to wear extensions, 4 frames in addendum-hair/stories/sat-2027-01-02/
+- [ ] Check membership prices on the memberships page before posting

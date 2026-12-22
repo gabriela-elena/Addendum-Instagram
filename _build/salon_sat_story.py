@@ -15,8 +15,8 @@ def s(*a, **k): return story('salon', *a, **k)
 F = [
  ('1-fresh-start', s(url(SALON_PH, 'lm-blowout.jpg'), 'New year, healthy hair', 'A fresh <i>start.</i>',
    'Gloss, treatment and trim ideas for January.', '', layout='low', pos='center 20%')),
- ('2-one-a-week', s(url(LM_PH, 'hair-light.jpg'), 'One a week', 'Gloss. Treat. <i>Trim.</i>',
-   'Pick four for the month, one each week.', '', layout='low', pos='center')),
+ ('2-one-a-week', s(url(LM_PH, 'hair-light.jpg'), 'Treatments we love', 'Gloss. Treat. <i>Trim.</i>',
+   'Clear Gloss, Hair Botox or a Milbon treatment.', '', layout='low', pos='center')),
  ('3-book', s(url(SALON_PH, 'lm-cut-blend.jpg'), 'January books are open', 'Start the year <i>right.</i>',
    'Book through the link in our bio.', '', layout='low', pos='center 25%')),
 ]

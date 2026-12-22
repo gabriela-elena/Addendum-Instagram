@@ -36,7 +36,7 @@ def stacked_lines_frame(img, lines, size='3000px auto', pos='50% 100%', dim=.38)
     rows = ''.join(f'<div style="margin-top:{0 if i == 0 else 150}px">{t}</div>' for i, t in enumerate(lines))
     return f'''<div class="cv"><div class="a" style="inset:0;background:#1C1712 url('{img}') {pos}/{size} no-repeat"></div>
   <div class="a" style="inset:0;background:rgba(28,23,18,{dim})"></div>
-  <div class="a" style="left:20px;right:20px;top:50%;transform:translateY(-50%);text-align:center;white-space:nowrap;font-family:'EB Garamond',Georgia,serif;font-weight:400;font-size:96px;letter-spacing:-.01em;line-height:1;color:#F4F1EA">{rows}</div></div>'''
+  <div class="a" style="left:20px;right:20px;top:50%;transform:translateY(-50%);text-align:center;white-space:nowrap;font-family:'EB Garamond',Georgia,serif;font-weight:400;font-size:78px;letter-spacing:-.01em;line-height:1;color:#F4F1EA">{rows}</div></div>'''
 
 def centered_paragraph_frame(img, head, para, dim=.62):
     """Centered headline and a centered paragraph over a darkened photo (user, 2026-12-22)."""

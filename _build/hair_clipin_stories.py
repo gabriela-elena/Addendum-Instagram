@@ -14,6 +14,13 @@ story_format.SHOW_CTA = False
 OUT = os.path.join(IG, 'hair-stories-clip-ins')
 def s(*a, **k): return story('hair', *a, **k)
 
+def side_by_side(img, label, head, body, bg):
+    """Text on the left, a single tall piece on the right (user, 2026-12-22)."""
+    return f'''<div class="cv lt" style="background:{bg}">
+  <div class="a" style="left:560px;right:0;top:0;bottom:0;background:{bg} url('{img}') 50% 50%/auto 1880px no-repeat"></div>
+  <div class="a" style="left:96px;width:560px;top:50%;transform:translateY(-50%)"><div class="lb">{label}</div><div class="h">{head}</div>
+  <div style="margin-top:50px"><div class="p" style="white-space:nowrap">{body}</div></div></div></div>'''
+
 F = [
  ('1-clip-ins', s(ph('blonde-denim.png'), 'Addendum Hair', 'Reserve<br><i>Clip-Ins</i>',
    'Instant length, no commitment.', '', layout='low', pos='center 20%', hpx=108, bpx=46)),
@@ -23,8 +30,8 @@ F = [
    'Three for every day, all for full volume.', '', layout='split', split_at=480, light=True, bg='#F7F6F2', size='1500px auto', pos='52% 0%')),
  ('4-day-night', s(ph('clip-in-sets/black-magic.jpg'), 'Clip in, clip out', 'All day, <i>not all night</i>',
    'Wear them all day, take them out at night.', '', layout='low', size='2800px auto', pos='50% 19%', bg='#F5F4F0')),
- ('5-test-piece', s(ph('clip-in-pieces-white/dark-n-stormy.png'), 'Not sure of your shade?', 'Test the <i>8th piece</i>',
-   'Packed separately, so you can check the match.', '', layout='split', split_at=560, light=True, bg='#FFFFFF', fit='contain')),
+ ('5-test-piece', side_by_side(ph('clip-in-pieces-white/dark-n-stormy.png'), 'Not sure of your shade?', 'Test the<br><i>8th piece</i>',
+   'Check your match first.', bg='#FFFFFF')),
  ('6-quality', s(ph('shades/black-velvet.png'), 'Reserve quality', 'No silicone <i>coating</i>',
    'Aligned cuticles that move like your own.', '', layout='low', light=True, pos='center 20%')),
  ('7-care', s(ph('products/doubleshot-editorial-lying.jpg'), 'Make them last', 'Up to a <i>year</i>',

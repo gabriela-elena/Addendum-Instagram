@@ -11,7 +11,7 @@ from common import IG, url, render, SALON_PH, LM_PH
 story_format.SHOW_CTA = False
 OUT = os.path.join(IG, 'salon-stories-sat-2026-12-26')
 def s(*a, **k): return story('salon', *a, **k)
-DARK_BROWN = '#2A1E16'
+DARK_BROWN = '#16100C'
 
 def treatments_frame(items, bg=DARK_BROWN):
     """All treatments on one dark brown slide, smaller type (user, 2026-12-22)."""

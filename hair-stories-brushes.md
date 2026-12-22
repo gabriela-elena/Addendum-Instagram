@@ -11,7 +11,7 @@ There's no CTA on the frames: add your own CTA and link sticker in Instagram. To
 | 3-round-brush | For the blowout · The Round Brush · Natural boar bristles and a cork handle. (on concrete) |
 | 4-double-shot | For the one who loves soft hair · Double Shot · Daily moisture for hair and extensions. |
 | 5-install-kit | For the stylist · Installation Tool Kit · Every essential install tool, in one case. (open case, tilted about 40° and running off the frame) |
-| 6-clip-ins | Wear as much as you need · Reserve Clip-Ins · Eight pieces of 100% virgin human hair. (dark The Revolver set, white text) |
+| 6-clip-ins | Instant length, no commitment · Reserve Clip-Ins · Wear them all day, take them out at night. (dark The Revolver set, white text) |
 | 7-shop | Addendum Hair · Shop Addendum · Brushes, clip-ins and care for extensions. |
 
 CTA ideas: Shop brushes · Find your brush · Brush up · Shop the brushes · Shop Double Shot (4) · Shop the kit (5) · Shop clip-ins (6) · Shop Addendum (7).

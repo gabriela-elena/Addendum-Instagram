@@ -23,8 +23,8 @@ F = [
    'Daily moisture for hair and extensions.', '', layout='top', light=True, pos='center 60%', text_top=230)),
  ('5-install-kit', s(url(HERE, 'assets', 'toolkit-rotated.jpg'), 'For the stylist', 'Installation <i>Tool Kit</i>',
    'Every essential install tool, in one case.', '', layout='top', light=True)),
- ('6-clip-ins', s(ph('clip-in-sets/the-revolver.jpg'), 'Wear as much as you need', 'Reserve <i>Clip-Ins</i>',
-   'Eight pieces of 100% virgin human hair.', '', layout='low', size='2800px auto', pos='50% 19%', bg='#F5F4F0')),
+ ('6-clip-ins', s(ph('clip-in-sets/the-revolver.jpg'), 'Instant length, no commitment', 'Reserve <i>Clip-Ins</i>',
+   'Wear them all day, take them out at night.', '', layout='low', size='2800px auto', pos='50% 19%', bg='#F5F4F0')),
  ('7-shop', s(ph('products/brush-on-hair-embossed.jpg'), 'Addendum Hair', 'Shop <i>Addendum</i>',
    'Brushes, clip-ins and care for extensions.', '', layout='top')),
 ]

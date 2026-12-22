@@ -60,7 +60,7 @@ F = [
  ('4-memberships', centered_paragraph_frame(shoot('Photo May 03 2026, 6 37 50 AM.jpg'), 'Blowout <i>Memberships.</i>',
    'Make every week feel like an occasion.<br>Four blowouts every month, for freshly washed and styled hair every week')),
  ('5-book', s(shoot('Photo Jun 26 2026, 2 08 54 AM.jpg'), 'Luxury, every week', 'Book your <i>blowout.</i>',
-   'Book through the link in our bio.', '', layout='low', pos='center 30%')),
+   '', '', layout='low', pos='center 30%')),
 ]
 only = sys.argv[1] if len(sys.argv) > 1 else ''
 for n, b in F:

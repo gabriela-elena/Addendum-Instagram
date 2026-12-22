@@ -7,7 +7,7 @@ There's no CTA on the frames: add your own CTA and link sticker in Instagram. To
 | Frame | Text on the frame |
 |---|---|
 | 1-brushes | The gift guide · Gifts for / hair people · Brushes, care and tools for extensions. (the three brushes against a wall) |
-| 2-wet-dry | Detangle and smooth · Wet + Dry Brush · Sold alone or as a set. (the two brushes crossed on gray) |
+| 2-wet-dry | Detangle and smooth · Wet + Dry Brush · Sold alone or as a set. (the two brushes on gray, rotated -38° and running off the frame) |
 | 3-round-brush | For the blowout · The Round Brush · Natural boar bristles and a cork handle. (on concrete) |
 | 4-double-shot | For the one with extensions · Double Shot · The leave-in made for extensions. |
 | 5-install-kit | For the stylist · Installation Tool Kit · Every essential install tool, in one case. (open case, tilted about 40° and running off the frame) |

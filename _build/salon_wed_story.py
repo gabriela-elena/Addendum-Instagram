@@ -38,6 +38,14 @@ def stacked_lines_frame(img, lines, size='3000px auto', pos='50% 100%', dim=.38)
   <div class="a" style="inset:0;background:rgba(28,23,18,{dim})"></div>
   <div class="a" style="left:20px;right:20px;top:50%;transform:translateY(-50%);text-align:center;white-space:nowrap;font-family:'EB Garamond',Georgia,serif;font-weight:400;font-size:120px;letter-spacing:-.015em;line-height:1;color:#F4F1EA">{rows}</div></div>'''
 
+def centered_paragraph_frame(img, head, para, dim=.62):
+    """Centered headline and a centered paragraph over a darkened photo (user, 2026-12-22)."""
+    return f'''<div class="cv"><div class="a" style="inset:0;background:url('{img}') center/cover"></div>
+  <div class="a" style="inset:0;background:rgba(28,23,18,{dim})"></div>
+  <div class="a" style="left:110px;right:110px;top:50%;transform:translateY(-50%);text-align:center">
+  <div class="h" style="font-size:104px">{head}</div>
+  <div class="p" style="font-size:42px;line-height:1.45;margin-top:56px">{para}</div></div></div>'''
+
 def type_frame(label, head, body, bg=DARK_BROWN):
     """Text only on the dark brown background."""
     return f'''<div class="cv" style="background:{bg}"><div class="a" style="left:96px;right:96px;top:50%;transform:translateY(-50%)">
@@ -49,7 +57,8 @@ F = [
  ('2-your-style', s(shoot('Photo Jun 26 2026, 2 04 49 AM.jpg'), 'Made for your hair', 'Sleek, soft or <i>volume.</i>',
    'Every blowout is tailored to the style you love.', '', layout='low', pos='center 30%')),
  ('3-freshly-washed', stacked_lines_frame(url(PH, 'clip-in-sets', 'rob-roy.jpg'), ['Freshly Washed', 'Professionally Styled', 'Effortlessly Polished'], size='5000px auto', pos='46% 52%')),
- ('4-memberships', photo_type_frame(shoot('Photo May 03 2026, 6 37 50 AM.jpg'), 'Blowout Memberships', 'Four blowouts,<br><i>every month.</i>', 'Freshly styled hair, every week.')),
+ ('4-memberships', centered_paragraph_frame(shoot('Photo May 03 2026, 6 37 50 AM.jpg'), 'Blowout<br><i>Memberships.</i>',
+   'Luxury shouldn’t be reserved for special occasions. Four blowouts every month, for freshly washed, professionally styled hair every week.')),
  ('5-book', s(shoot('Photo Jun 26 2026, 2 08 54 AM.jpg'), 'Luxury, every week', 'Book your <i>blowout.</i>',
    'Book through the link in our bio.', '', layout='low', pos='center 30%')),
 ]

@@ -42,7 +42,7 @@ body{{background:{b['bg']};color:{b['fg']};-webkit-font-smoothing:antialiased}}
 .lt{{color:{b['fg_dk']}}} .lt .lb{{color:{b['sub_dk']}}} .lt .p{{color:{b['fg_dk']}}}
 """
 
-def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='cover', light=False, bg=None, split_at=720, img_bottom=None, size=None, text_top=300, blend=False, hpx=None, bpx=None, dim=0):
+def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='cover', light=False, bg=None, split_at=720, img_bottom=None, size=None, text_top=300, blend=False, hpx=None, bpx=None, dim=0, text_bottom=None):
     b = SALON if brand == 'salon' else HAIR
     ov, gap = b['ov'], b['gap']
     hs = f' style="font-size:{hpx}px"' if hpx else ''
@@ -72,7 +72,8 @@ def story(brand, img, label, head, body, link, layout='mid', pos='center', fit='
         txt = (f'<div class="a" style="left:96px;right:96px;top:820px">{lab}</div>'
                f'<div class="a" style="left:96px;right:96px;bottom:{H - CTA_TOP + 50}px">{bod}</div>')
     elif layout == 'low':
-        txt = f'<div class="a" style="left:96px;right:96px;bottom:{H - CTA_TOP + 60}px">{lab}<div style="margin-top:{gap}px">{bod}</div></div>'
+        tb = text_bottom if text_bottom is not None else H - CTA_TOP + 60
+        txt = f'<div class="a" style="left:96px;right:96px;bottom:{tb}px">{lab}<div style="margin-top:{gap}px">{bod}</div></div>'
     else:  # top
         txt = f'<div class="a" style="left:96px;right:96px;top:{text_top}px">{lab}<div style="margin-top:{gap}px">{bod}</div></div>'
     return f'<div class="{cls}">{photo}{shade}{txt}{cta}</div>'

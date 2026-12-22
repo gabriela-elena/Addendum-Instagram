@@ -24,7 +24,7 @@ def side_by_side(img, label, head, body, bg):
 
 F = [
  ('1-clip-ins', s(ph('blonde-denim.png'), 'Addendum Hair', 'Reserve<br><i>Clip-Ins</i>',
-   'Instant length, no commitment.', '', layout='low', pos='center 20%', hpx=108, bpx=46, dim=.18)),
+   'Instant length, no commitment.', '', layout='low', pos='center 20%', hpx=108, bpx=46, dim=.28)),
  ('2-shades', s(ph('shades/mai-tai.png'), 'Find your match', 'Fifteen <i>shades</i>',
    'From the lightest blonde to black.', '', layout='top', pos='center')),
  ('3-your-way', s(ph('clip-in-sets/mai-tai.jpg'), 'Wear as much as you need', 'Three or <i>all</i>',

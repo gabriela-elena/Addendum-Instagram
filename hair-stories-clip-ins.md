@@ -11,6 +11,6 @@ The photos are real product shots and the blonde-in-denim model shot. There are 
 | 3-your-way | Wear as much as you need · Three or all · Three for every day, all for full volume. | Shop clip-ins |
 | 4-day-night | Clip in, clip out · All day, not all night · Wear them all day, take them out at night. | Shop clip-ins |
 | 5-test-piece | Not sure of your match? · Try the color / match piece · The 8th piece is packed separately, so you can check your match before opening the main bag. (piece left, text lower right) | Find your shade |
-| 6-quality | Reserve quality · No silicone coating · Aligned cuticles that move like your own. | Shop clip-ins |
+| 6-finish | The finish · Lies flat. Blends in. · Natural looking length, body and movement. (close-up of a curl) | Shop clip-ins |
 | 7-care | Make them last · Up to a year · With a daily leave-in and gentle brushing. | Shop Double Shot |
 | 8-shop | Addendum Hair · Shop Clip-Ins · Find your shade online. | Shop clip-ins |

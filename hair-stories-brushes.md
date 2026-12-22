@@ -6,7 +6,7 @@ There's no CTA on the frames: add your own CTA and link sticker in Instagram. To
 
 | Frame | Text on the frame |
 |---|---|
-| 1-brushes | The Addendum brushes · Made for extensions · One for every step of your routine. |
+| 1-brushes | The gift guide · Gifts for hair people · Brushes made for extensions, for them or for you. |
 | 2-wet-brush | For wet hair · The Wet Brush · Stainless steel bristles that detangle fast. |
 | 3-dry-brush | For dry hair · The Dry Brush · Boar bristles and nylon pins, for shine. |
 | 4-round-brush | For the blowout · The Round Brush · Natural boar bristles and a cork handle. |

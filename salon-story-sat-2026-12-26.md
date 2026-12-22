@@ -4,7 +4,7 @@
 
 | Frame | Text on the frame |
 |---|---|
-| 1-fresh-start | New year, healthy hair · A fresh *start.* · Gloss, treatment and trim ideas for January. |
+| 1-fresh-start | New year, healthy hair · A fresh *start.* · Treatments and trims for a healthy start. |
 | 2-one-a-week | Treatments we love · Gloss. Treat. *Trim.* · The Hair Polish, Hair Botox or a Milbon treatment. |
 | 3-treatments | Dark brown, smaller type: For strength · Hair *Botox.* · Restores moisture and shine. Lasts up to four weeks. / For shine · The Hair *Polish.* · Smooth, glossy lengths after the holidays. (confirm this line) / For frizz · Keratin *Smoothing.* · Smoother, softer hair with far less frizz. |
 | 4-book | January books are open · Start the year *right.* · Book through the link in our bio. |
